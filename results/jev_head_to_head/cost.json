@@ -1,0 +1,39 @@
+{
+  "model": "jev-1.13.0",
+  "price_per_million_input_tokens": 0.042,
+  "output_tokens": "free",
+  "cap_dollars": 5.0,
+  "stages": {
+    "pilot": {
+      "requests": 30,
+      "input_tokens": 20926,
+      "characters": 0,
+      "dollars": 0.000879
+    },
+    "test": {
+      "requests": 14496,
+      "input_tokens": 9086835,
+      "characters": 0,
+      "dollars": 0.381647
+    },
+    "validation": {
+      "requests": 21411,
+      "input_tokens": 13243585,
+      "characters": 0,
+      "dollars": 0.556231
+    }
+  },
+  "total": {
+    "requests": 35937,
+    "input_tokens": 22351346,
+    "dollars": 0.938757
+  },
+  "updated_utc": "2026-09-29T02:07:08Z",
+  "projection_after_pilot": {
+    "validation_dollars": 0.4044,
+    "test_dollars_two_wordings": 0.3046,
+    "session_total_dollars": 0.7098
+  },
+  "tokens_per_char": 0.456551,
+  "tokens_per_char_measured_on": "the pilot's 30 requests"
+}

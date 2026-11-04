@@ -1,0 +1,30 @@
+{
+  "rule": "correction 3: a reported 0 is read as 0.0025 and the row renormalized; here, the test items whose right answer Jev reported as 0, and the uncalibrated log loss with the values as reported (clipped as metrics.py clips) beside the log loss as read",
+  "questions": {
+    "pubmedqa_answer": {
+      "jev": {
+        "wording": "base",
+        "n": 500,
+        "reported_zero_on_the_label": 28,
+        "raw_log_loss_as_reported": 1.9845287303863086,
+        "raw_log_loss_as_read": 0.7756819022166475
+      }
+    },
+    "readmit_window": {
+      "jev": {
+        "wording": "w1",
+        "n": 6998,
+        "reported_zero_on_the_label": 223,
+        "raw_log_loss_as_reported": 2.4858558488500186,
+        "raw_log_loss_as_read": 1.7966379482696777
+      },
+      "jev_base": {
+        "wording": "base",
+        "n": 6998,
+        "reported_zero_on_the_label": 1,
+        "raw_log_loss_as_reported": 1.5550908811107744,
+        "raw_log_loss_as_read": 1.5520022003781602
+      }
+    }
+  }
+}

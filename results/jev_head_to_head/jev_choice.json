@@ -1,0 +1,66 @@
+{
+  "model": "jev-1.13.0",
+  "time_utc": "2026-09-29T01:31:35Z",
+  "questions": {
+    "pubmedqa_answer": {
+      "n": 150,
+      "chosen": "base",
+      "temperature": 2.105490750463739,
+      "wordings": {
+        "base": {
+          "raw_log_loss": 0.8070730014233845,
+          "out_of_fold_log_loss": 0.6129297305390127,
+          "temperature": 2.105490750463739,
+          "reported_zero_on_the_label": 7
+        },
+        "w1": {
+          "raw_log_loss": 0.9531107996578013,
+          "out_of_fold_log_loss": 0.7245506586971233,
+          "temperature": 2.2979018114979386,
+          "reported_zero_on_the_label": 9
+        },
+        "w2": {
+          "raw_log_loss": 0.8156602711599006,
+          "out_of_fold_log_loss": 0.6255030553317196,
+          "temperature": 2.1046150942727597,
+          "reported_zero_on_the_label": 6
+        }
+      }
+    },
+    "readmit_window": {
+      "n": 6997,
+      "chosen": "w1",
+      "temperature": 4.269843691808943,
+      "wordings": {
+        "base": {
+          "raw_log_loss": 1.5556552706839502,
+          "out_of_fold_log_loss": 0.9847541518977214,
+          "temperature": 3.683114228766186,
+          "reported_zero_on_the_label": 0
+        },
+        "w1": {
+          "raw_log_loss": 1.8015918854165405,
+          "out_of_fold_log_loss": 0.9742576330417855,
+          "temperature": 4.269843691808943,
+          "reported_zero_on_the_label": 255
+        },
+        "w2": {
+          "raw_log_loss": 1.750147356975373,
+          "out_of_fold_log_loss": 1.1388505770658839,
+          "temperature": 10.0,
+          "reported_zero_on_the_label": 0
+        }
+      },
+      "decision_weights": [
+        1.0,
+        2.82842712474619,
+        1.9999999999999998
+      ],
+      "validation_macro_f1_with_weights": 0.34755122941849037
+    }
+  },
+  "rule": "for each question, the wording with the lowest out-of-fold log loss with a temperature (calibration_family_cv.py's temperature family, 5 folds, 20 repeats, seed 20260927) on the validation items used for the temperature; an exact tie goes to base, then w1",
+  "models_in_responses": [
+    "jev-1.13.0"
+  ]
+}

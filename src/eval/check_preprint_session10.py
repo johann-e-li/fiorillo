@@ -27,6 +27,10 @@ The check passes when no row is MISMATCH and every NO SOURCE row names its origi
 Usage (from the project folder or with --root):
   python3 src/eval/check_preprint_session10.py            # writes docs/preprint/figure_check.md
   python3 src/eval/check_preprint_session10.py --list     # prints every number by section, writes nothing
+  python3 src/eval/check_preprint_session10.py --tex docs/preprint/jamia/fiorillo_jamia.tex \
+      docs/preprint/jamia/supplement.tex --tables docs/preprint/jamia/tables \
+      --sources docs/preprint/jamia/figure_sources.json --out docs/preprint/jamia/figure_check.md
+                                                          # the JAMIA version (correction 12 of docs/prompt_session11.md)
 """
 import argparse
 import csv
@@ -398,18 +402,27 @@ def date_text(t, form):
 
 # ---------------------------------------------------------------- the check
 
-def run(root=ROOT, write=True, listing=False):
+def run(root=ROOT, write=True, listing=False, tex=(TEX,), tables_dir=TABLES, sources=SOURCES, out=OUT):
+    """tex: one or more LaTeX sources (the JAMIA version passes its main text and its supplement), whose section names
+    must differ; tables_dir: the folder of the table fragments they input; sources: figure_sources.json; out: the
+    report (correction 12 of docs/prompt_session11.md added these options; the defaults are the preprint's)."""
     root = Path(root)
-    tex = (root / TEX).read_text(encoding="utf-8")
-    secs = sections(tex)
-    tables = sorted(set(re.findall(r"\\input\{tables/([a-z_0-9]+)\.tex\}", tex)))
+    texts = [(root / t).read_text(encoding="utf-8") for t in tex]
+    secs = {}
+    for t in texts:
+        for name, body in sections(t).items():
+            if name in secs:
+                raise SystemExit(f"the section {name} appears twice in {', '.join(tex)}")
+            secs[name] = body
+    tables = sorted(set(n for t in texts for n in re.findall(r"\\input\{tables/([a-z_0-9]+)\.tex\}", t)))
+    paths = {"tex": list(tex), "tables": tables_dir, "sources": sources, "out": out}
     places = []  # (where, kind, token, context)
     placeholders = []
     for name, body in secs.items():
         for kind, tok, ctx in tokens(clean(body, placeholders)):
             places.append((f"text:{name}", kind, tok, ctx))
     for t in tables:
-        frag = (root / TABLES / f"{t}.tex").read_text(encoding="utf-8")
+        frag = (root / tables_dir / f"{t}.tex").read_text(encoding="utf-8")
         for kind, tok, ctx in tokens(clean(frag)):
             places.append((f"table:{t}", kind, tok, ctx))
     if listing:
@@ -417,7 +430,7 @@ def run(root=ROOT, write=True, listing=False):
             print(f"{where}\t{kind}\t{tok}\t{ctx}")
         print(f"{len(places)} numbers; placeholders: {placeholders}")
         return 0
-    src = json.loads((root / SOURCES).read_text(encoding="utf-8"))
+    src = json.loads((root / sources).read_text(encoding="utf-8"))
     C = Checker(root)
     checked = {}
     for i, e in enumerate(src["entries"] + src.get("dates", [])):
@@ -461,7 +474,7 @@ def run(root=ROOT, write=True, listing=False):
         print("   UNREAD", u, flush=True)
     unused = [i for i, e in enumerate(entries) if checked[i][0] != "PASS"]
     if write:
-        write_report(root, rows, placeholders, stale, unused, entries, checked, src, unread)
+        write_report(root, rows, placeholders, stale, unused, entries, checked, src, unread, paths)
     n = {s: sum(r[3] == s for r in rows) for s in ("PASS", "MISMATCH", "NO SOURCE")}
     print(f"{len(rows)} numbers: {n['PASS']} PASS, {n['MISMATCH']} MISMATCH, {n['NO SOURCE']} NO SOURCE "
           f"({sum(1 for r in rows if r[3] == 'NO SOURCE' and not r[4])} without an origin); "
@@ -472,16 +485,18 @@ def run(root=ROOT, write=True, listing=False):
     return 1 if bad or unused or stale or unread else 0
 
 
-def write_report(root, rows, placeholders, stale, unused, entries, checked, src, unread=()):
+def write_report(root, rows, placeholders, stale, unused, entries, checked, src, unread=(), paths=None):
+    paths = paths or {"tex": [TEX], "tables": TABLES, "sources": SOURCES, "out": OUT}
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     n = {s: sum(r[3] == s for r in rows) for s in ("PASS", "MISMATCH", "NO SOURCE")}
     no_origin = sum(1 for r in rows if r[3] == "NO SOURCE" and not r[4])
     verdict = "PASSES" if not (n["MISMATCH"] or no_origin or unused or stale or unread) else "FAILS"
     lines = [
-        "# The preprint's figure check",
+        "# The preprint's figure check" if paths["tex"] == [TEX] else "# The JAMIA version's figure check",
         "Study: ed-decision-model (open medical typed-decision encoder built on Laya)   Prepared: "
         + dt.datetime.now(dt.timezone.utc).strftime("%-d %B %Y").lstrip("0"),
-        f"Sources: {TEX} and the table fragments it inputs ({TABLES}/); {SOURCES} (written {src.get('time_utc')}); "
+        f"Sources: {' and '.join(paths['tex'])} and the table fragments they input ({paths['tables']}/); "
+        f"{paths['sources']} (written {src.get('time_utc')}); "
         "the results files it names; src/eval/check_preprint_session10.py, which wrote this file at " + now,
         f"Status: complete (the check {verdict})",
         "",
@@ -531,15 +546,20 @@ def write_report(root, rows, placeholders, stale, unused, entries, checked, src,
         for i in unused:
             e = entries[i]
             lines.append(f"- {e.get('where')}: {e.get('printed')} ({checked[i][0]}; {checked[i][2]})")
-    (root / OUT).write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (root / paths["out"]).write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--list", action="store_true", help="print every number by section and write nothing")
+    parser.add_argument("--tex", nargs="+", default=[TEX], help="the LaTeX source or sources (default: the preprint's)")
+    parser.add_argument("--tables", default=TABLES, help="the folder of the table fragments the sources input")
+    parser.add_argument("--sources", default=SOURCES, help="the figure_sources.json to check against")
+    parser.add_argument("--out", default=OUT, help="the report to write")
     args = parser.parse_args(argv)
-    return run(args.root, write=not args.list, listing=args.list)
+    return run(args.root, write=not args.list, listing=args.list, tex=tuple(args.tex), tables_dir=args.tables,
+               sources=args.sources, out=args.out)
 
 
 if __name__ == "__main__":

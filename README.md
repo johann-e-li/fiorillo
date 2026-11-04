@@ -16,6 +16,7 @@ The paper is on arXiv: [arXiv:2610.07019](https://arxiv.org/abs/2610.07019).
 - `scripts/`: the scripts I ran on my Mac and on rented cloud servers with graphics processing units, including the release script and the release's reproducibility check.
 - `results/`: the results files of v0.4 and v0.5, the two versions the paper reports (its full-data model and its released model), and the earlier results files that the documents below cite.
 - `docs/`: the registration (`osf_prereg_fiorillo_v0_4.md`) and its update (`osf_update_session9.md`), the reports on v0.4 and v0.5 with their figure checks, the model card of v0.5, the paper's sources (`docs/preprint/` for its first version and `docs/preprint/v2/` for its second) with the checks I ran on them, and an independent review of its draft (`docs/research/`).
+- An earlier comparison of Fiorillo's first public version, v0.1, with Jev, a commercial model by TypeSafe that answers multiple-choice questions about a structured record, on PubMedQA and the readmission task: its report (`docs/jev_head_to_head.md`) with its figure check, and its results files (`results/jev_head_to_head/`), without the requests sent to Jev, which hold the datasets' records as sent. TypeSafe answered in writing on 8 October 2026 that using Jev's outputs only for this evaluation is acceptable under its Master Customer Agreement.
 
 This is a copy of the parts of my working repository that the paper relies on. Some files cite my working plans, log and notes, which are not part of it.
 

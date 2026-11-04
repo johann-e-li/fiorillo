@@ -1,0 +1,48 @@
+# Session 6 (docs/prompt_session6.md, THE WORDINGS): the three wordings of each question sent to Jev. base is the question
+# bank's entry (src/questions/public_v0.yaml), copied unchanged (src/eval/jev_run.py check compares them); w1 and w2 are
+# fixed in the plan, character for character. Each wording keeps the bank's type and option order. Do not edit.
+questions:
+  pubmedqa_answer:
+    base:
+      type: choice
+      instructions: "Based only on this abstract, what is the answer to the research question?"
+      criteria:
+        "yes": "the reported results support yes"
+        "no": "the reported results support no"
+        "maybe": "the reported results are inconclusive"
+    w1:
+      type: choice
+      instructions: "Read the research question and the results reported in this abstract. Using only those results, answer the research question with yes, no or maybe."
+      criteria:
+        "yes": "the reported results answer the research question with yes"
+        "no": "the reported results answer the research question with no"
+        "maybe": "the reported results are mixed or inconclusive, so they do not settle the research question"
+    w2:
+      type: choice
+      instructions: "Answer the research question in `question` using only the abstract text in `contexts`."
+      criteria:
+        "yes": "yes"
+        "no": "no"
+        "maybe": "maybe"
+  readmit_window:
+    base:
+      type: score
+      instructions: "How soon after this hospital discharge is the patient readmitted?"
+      criteria:
+        - "no readmission after this discharge"
+        - "readmitted more than 30 days after this discharge"
+        - "readmitted within 30 days of this discharge"
+    w1:
+      type: score
+      instructions: "This record describes one hospital stay of a patient with diabetes, from admission to discharge. After this discharge, is the patient readmitted to a hospital, and if so, how soon?"
+      criteria:
+        - "not readmitted after this discharge"
+        - "readmitted more than 30 days after this discharge"
+        - "readmitted within 30 days of this discharge"
+    w2:
+      type: score
+      instructions: "Predict this patient's next hospital readmission after this discharge."
+      criteria:
+        - "no readmission"
+        - "readmission more than 30 days after discharge"
+        - "readmission within 30 days of discharge"

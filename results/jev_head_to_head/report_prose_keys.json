@@ -1,0 +1,293 @@
+[
+ {
+  "text": "- Jev's test predictions were made once. The test stage began at 01:42:56 UTC on 29 September 2026 (testpreds_log.json), after jev_choice.json was committed at 01:32:01 UTC (commit 1456edc); the SHA-256 that testpreds_log.json records for jev_choice.json (1874eedd…) is the committed file's. All 14,496 test requests (500 PubMedQA items on base; 6,998 readmission encounters on w1 and again on base) returned HTTP 200 from jev-1.13.0, between 01:42:56 and 02:07:06 UTC (the calls files). The section How each stage is run gave the test stage 7,498 or 14,996 requests; that was incomplete, because each question's second wording is sent only when base is not chosen, and with one question on base and the other not, the count is 14,496.",
+  "keys": [
+   "L|test_stage_start_utc",
+   "G|choice_commit_utc",
+   "L|jev_choice_sha256",
+   "D|test_requests",
+   "D|pubmedqa_items",
+   "D|readmit_encounters",
+   "D|test_first_utc",
+   "D|test_last_utc",
+   "D|test_requests"
+  ]
+ },
+ {
+  "text": "- Other figures written in the method section before the runs: the pilot answered 30 of its 40 requests before correction 3, and the other 10 were sent by the validation stage; the estimate made before the pilot, at 0.25 tokens a character (about $0.22 for the validation stage and at most $0.17 for the test stage), was below the spend ($0.5571 for the pilot and validation stages together and $0.3816 for the test stage, cost.json); the pilot measured 0.4566 tokens a character.",
+  "keys": [
+   "CST|stages|pilot|requests",
+   "Q|40",
+   "D|pilot_unanswered",
+   "Q|0.25",
+   "Q|0.22",
+   "Q|0.17",
+   "D|pilot_and_validation_dollars",
+   "CST|stages|test|dollars",
+   "CST|tokens_per_char"
+  ]
+ },
+ {
+  "text": "- Chosen on validation (jev_choice.json): for PubMedQA the question bank's wording (base), temperature 2.1055; for readmission w1, temperature 4.2698, decision weights 1.0000, 2.8284 and 2.0000. Jev on base for readmission (jev_base) uses base's own temperature, 3.6831, and its own decision weights (1.0000, 2.8284 and 1.8340).",
+  "keys": [
+   "K|pubmedqa_answer|temperature",
+   "K|readmit_window|temperature",
+   "W|jev|0",
+   "W|jev|1",
+   "W|jev|2",
+   "K|readmit_window|wordings|base|temperature",
+   "W|jev_base|0",
+   "W|jev_base|1",
+   "W|jev_base|2"
+  ]
+ },
+ {
+  "text": "- Every Jev prediction file has a row for every test record (500 for PubMedQA, 6,998 for readmission), and compare_jev.py, which stops on a missing row or on a label that differs from the records, ran to the end.",
+  "keys": [
+   "D|pubmedqa_items",
+   "D|readmit_encounters"
+  ]
+ },
+ {
+  "text": "- A cell gives the estimate and its 95 percent interval, rounded to four decimals from comparison.json, which keeps six. Intervals come from 1,000 bootstrap resamples of test rows (seed 20260927, percentile method); a difference, always \"system minus reference\", uses the same resamples for both (paired).",
+  "keys": [
+   "SET|resamples",
+   "SET|seed"
+  ]
+ },
+ {
+  "text": "- Resampling inflates ECE, so an ECE interval can lie above its estimate: v0.1's ECE on pubmedqa_answer is 0.0276, with an interval of 0.0301 to 0.0818.",
+  "keys": [
+   "M|pubmedqa_answer|arm_laya|ece|estimate",
+   "M|pubmedqa_answer|arm_laya|ece|low",
+   "M|pubmedqa_answer|arm_laya|ece|high"
+  ]
+ },
+ {
+  "text": "- Decision weights (readmission, macro-F1 with decision weights) are fitted on each system's validation predictions and held fixed in the resamples, so those intervals leave out the uncertainty of choosing the weights. For jev-raw the fitted weight of the third level is 16.0000, the top of the grid session 4 fixed, so its macro-F1 with decision weights may be held down by the grid.",
+  "keys": [
+   "W|jev-raw|2"
+  ]
+ },
+ {
+  "text": "- pubmedqa_answer: the 500 official PubMedQA test items, three answers (yes, no, maybe). pubmedqa_yes_no: the 445 of them labeled yes or no, with each system's three-answer probabilities renormalized over yes and no. readmit_window: 6,998 test encounters, three levels (not readmitted; readmitted after more than 30 days; within 30 days); the 30-day metrics use the probability of the third level.",
+  "keys": [
+   "N|pubmedqa_answer",
+   "N|pubmedqa_yes_no",
+   "N|readmit_window"
+  ]
+ },
+ {
+  "text": "- PubMedQA, three answers (J1). Jev with its temperature had a lower log loss than v0.1, 0.5807 against 0.7428: v0.1 minus Jev 0.1621 (0.1030 to 0.2230). Its Brier score was lower, and its accuracy (0.7760 against 0.7140) and macro-F1 (0.6032 against 0.5005) were higher. For ECE no difference was detected: -0.0191 (-0.0392 to 0.0283), which excludes v0.1's ECE being more than 0.0283 above Jev's or more than 0.0392 below it.",
+  "keys": [
+   "M|pubmedqa_answer|jev|log_loss|estimate",
+   "M|pubmedqa_answer|arm_laya|log_loss|estimate",
+   "C|J1|pubmedqa_answer|arm_laya|jev|log_loss|estimate",
+   "C|J1|pubmedqa_answer|arm_laya|jev|log_loss|low",
+   "C|J1|pubmedqa_answer|arm_laya|jev|log_loss|high",
+   "M|pubmedqa_answer|jev|accuracy|estimate",
+   "M|pubmedqa_answer|arm_laya|accuracy|estimate",
+   "M|pubmedqa_answer|jev|macro_f1|estimate",
+   "M|pubmedqa_answer|arm_laya|macro_f1|estimate",
+   "C|J1|pubmedqa_answer|arm_laya|jev|ece|estimate",
+   "C|J1|pubmedqa_answer|arm_laya|jev|ece|low",
+   "C|J1|pubmedqa_answer|arm_laya|jev|ece|high",
+   "C|J1|pubmedqa_answer|arm_laya|jev|ece|high",
+   "C|J1|pubmedqa_answer|arm_laya|jev|ece|low|abs"
+  ]
+ },
+ {
+  "text": "- Jev gave maybe as its top answer for 36 of the 500 items and was right on 6 of the 55 maybe items; v0.1 and the v0.2 candidate never did (0 and 0 of 500 items). Jev's F1 on the maybe answer is 0.1319 against v0.1's 0.0000, which accounts for 0.0440 of the 0.1027 difference in macro-F1; the rest comes from the yes and no answers (all derived from the three prediction files).",
+  "keys": [
+   "D|jev_top_maybe",
+   "D|pubmedqa_items",
+   "D|jev_right_maybe",
+   "D|maybe_items",
+   "D|v01_top_maybe",
+   "D|cand_top_maybe",
+   "D|pubmedqa_items",
+   "D|jev_f1_maybe",
+   "D|v01_f1_maybe",
+   "D|maybe_share_of_macro_f1_gap",
+   "C|J1|pubmedqa_answer|arm_laya|jev|macro_f1|estimate|abs"
+  ]
+ },
+ {
+  "text": "- PubMedQA, yes-or-no items (J1). Jev's accuracy was 0.9101 against v0.1's 0.8022, and its log loss 0.2534 against 0.4412: v0.1 minus Jev 0.1878 (0.1305 to 0.2371). For ECE no difference was detected (-0.0022, -0.0261 to 0.0410), which excludes v0.1's ECE being more than 0.0410 above Jev's or more than 0.0261 below it.",
+  "keys": [
+   "M|pubmedqa_yes_no|jev|accuracy|estimate",
+   "M|pubmedqa_yes_no|arm_laya|accuracy|estimate",
+   "M|pubmedqa_yes_no|jev|log_loss|estimate",
+   "M|pubmedqa_yes_no|arm_laya|log_loss|estimate",
+   "C|J1|pubmedqa_yes_no|arm_laya|jev|log_loss|estimate",
+   "C|J1|pubmedqa_yes_no|arm_laya|jev|log_loss|low",
+   "C|J1|pubmedqa_yes_no|arm_laya|jev|log_loss|high",
+   "C|J1|pubmedqa_yes_no|arm_laya|jev|ece|estimate",
+   "C|J1|pubmedqa_yes_no|arm_laya|jev|ece|low",
+   "C|J1|pubmedqa_yes_no|arm_laya|jev|ece|high",
+   "C|J1|pubmedqa_yes_no|arm_laya|jev|ece|high",
+   "C|J1|pubmedqa_yes_no|arm_laya|jev|ece|low|abs"
+  ]
+ },
+ {
+  "text": "- Without its temperature (jev-raw: Jev's probabilities without the temperature, with correction 3's reading of reported zeros; Table 10), Jev's three-answer log loss was 0.7757, and against v0.1 no difference was detected (-0.0329, -0.1445 to 0.0787), an interval that excludes an advantage larger than 0.1445 for v0.1 or larger than 0.0787 for Jev. Raw Jev's Brier score was still lower (v0.1 minus raw Jev 0.0675, 0.0212 to 0.1116), and v0.1's ECE was lower (0.0276 against 0.1444). On the yes-or-no items raw Jev's log loss was still lower than v0.1's (0.3225 against 0.4412; v0.1 minus raw Jev 0.1187, 0.0151 to 0.2118). A temperature does not change the top answer, so accuracy and macro-F1 are the same with and without it.",
+  "keys": [
+   "M|pubmedqa_answer|jev-raw|log_loss|estimate",
+   "C|J1|pubmedqa_answer|arm_laya|jev-raw|log_loss|estimate",
+   "C|J1|pubmedqa_answer|arm_laya|jev-raw|log_loss|low",
+   "C|J1|pubmedqa_answer|arm_laya|jev-raw|log_loss|high",
+   "C|J1|pubmedqa_answer|arm_laya|jev-raw|log_loss|low|abs",
+   "C|J1|pubmedqa_answer|arm_laya|jev-raw|log_loss|high",
+   "C|J1|pubmedqa_answer|arm_laya|jev-raw|brier|estimate",
+   "C|J1|pubmedqa_answer|arm_laya|jev-raw|brier|low",
+   "C|J1|pubmedqa_answer|arm_laya|jev-raw|brier|high",
+   "M|pubmedqa_answer|arm_laya|ece|estimate",
+   "M|pubmedqa_answer|jev-raw|ece|estimate",
+   "M|pubmedqa_yes_no|jev-raw|log_loss|estimate",
+   "M|pubmedqa_yes_no|arm_laya|log_loss|estimate",
+   "C|J1|pubmedqa_yes_no|arm_laya|jev-raw|log_loss|estimate",
+   "C|J1|pubmedqa_yes_no|arm_laya|jev-raw|log_loss|low",
+   "C|J1|pubmedqa_yes_no|arm_laya|jev-raw|log_loss|high"
+  ]
+ },
+ {
+  "text": "- Readmission (J1). Jev was worse than v0.1 on all eight ranked metrics. Its log loss was 0.9734 against 0.8524: v0.1 minus Jev -0.1210 (-0.1305 to -0.1109). Its AUROC for readmission within 30 days was 0.5556 against 0.6423 (v0.1 minus Jev 0.0867, 0.0619 to 0.1134). Jev's log loss was also above the prior's, 0.8861 (Jev minus the prior 0.0873, 0.0774 to 0.0961), and LightGBM's, 0.8400.",
+  "keys": [
+   "M|readmit_window|jev|log_loss|estimate",
+   "M|readmit_window|arm_laya|log_loss|estimate",
+   "C|J1|readmit_window|arm_laya|jev|log_loss|estimate",
+   "C|J1|readmit_window|arm_laya|jev|log_loss|low",
+   "C|J1|readmit_window|arm_laya|jev|log_loss|high",
+   "M|readmit_window|jev|auroc_30d|estimate",
+   "M|readmit_window|arm_laya|auroc_30d|estimate",
+   "C|J1|readmit_window|arm_laya|jev|auroc_30d|estimate",
+   "C|J1|readmit_window|arm_laya|jev|auroc_30d|low",
+   "C|J1|readmit_window|arm_laya|jev|auroc_30d|high",
+   "M|readmit_window|prior|log_loss|estimate",
+   "C|J3|readmit_window|jev|prior|log_loss|estimate",
+   "C|J3|readmit_window|jev|prior|log_loss|low",
+   "C|J3|readmit_window|jev|prior|log_loss|high",
+   "M|readmit_window|lightgbm|log_loss|estimate"
+  ]
+ },
+ {
+  "text": "- Jev's top answer was \"not readmitted\" for 6,997 of the 6,998 test encounters, with and without its temperature. The other, a readmission within 30 days, was an exact tie between \"not readmitted\" and \"within 30 days\" (0.48 each as reported), which the metrics count as \"not readmitted\" (the first of equal values); so Jev's accuracy, macro-F1 and quadratic weighted kappa equal the prior's (derived from the prediction files). Its probabilities still ranked the encounters a little: AUROC within 30 days 0.5556 (0.5304 to 0.5802), above chance.",
+  "keys": [
+   "D|jev_top_not_readmitted",
+   "D|readmit_encounters",
+   "D|jevraw_tie_p0",
+   "M|readmit_window|jev|auroc_30d|estimate",
+   "M|readmit_window|jev|auroc_30d|low",
+   "M|readmit_window|jev|auroc_30d|high"
+  ]
+ },
+ {
+  "text": "- Calibration for readmission within 30 days. Without its temperature, Jev's mean probability of readmission within 30 days was 0.0314; with it, 0.2360; the observed rate was 0.0869 (608 of 6,998 encounters; derived from the prediction files). One temperature flattens all three levels together: it brought Jev's ECE down from 0.3632 to 0.0448, but put readmission within 30 days well above the observed rate (calibration intercept -1.1815, against -0.0957 for v0.1). The same holds in every subgroup (Table 9): Jev's expected rate lies between 0.2321 and 0.2406 in every group, the observed rates between 0.0455 and 0.1204, and every group's observed/expected interval lies below 1 (the highest upper end is 0.5936).",
+  "keys": [
+   "D|jevraw_mean_p30",
+   "D|jev_mean_p30",
+   "D|observed_rate_30",
+   "D|observed_30",
+   "D|readmit_encounters",
+   "M|readmit_window|jev-raw|ece|estimate",
+   "M|readmit_window|jev|ece|estimate",
+   "M|readmit_window|jev|calibration_intercept_30d|estimate",
+   "M|readmit_window|arm_laya|calibration_intercept_30d|estimate",
+   "S|min|expected_30d",
+   "S|max|expected_30d",
+   "S|min|observed_30d",
+   "S|max|observed_30d",
+   "S|maxhigh|observed_expected_30d"
+  ]
+ },
+ {
+  "text": "- The v0.2 candidate (J2) gets the same reading as v0.1 on every metric of every evaluation (Table 4; log loss, candidate minus Jev: PubMedQA, three answers, 0.1440, 0.0860 to 0.2071; readmission -0.1192, -0.1283 to -0.1096), except ECE on readmission, where no difference was detected between the candidate and Jev (-0.0107, -0.0277 to 0.0083), an interval that excludes an ECE for the candidate more than 0.0277 below Jev's or more than 0.0083 above it.",
+  "keys": [
+   "C|J2|pubmedqa_answer|s5_final_fresh_head|jev|log_loss|estimate",
+   "C|J2|pubmedqa_answer|s5_final_fresh_head|jev|log_loss|low",
+   "C|J2|pubmedqa_answer|s5_final_fresh_head|jev|log_loss|high",
+   "C|J2|readmit_window|s5_final_fresh_head|jev|log_loss|estimate",
+   "C|J2|readmit_window|s5_final_fresh_head|jev|log_loss|low",
+   "C|J2|readmit_window|s5_final_fresh_head|jev|log_loss|high",
+   "C|J2|readmit_window|s5_final_fresh_head|jev|ece|estimate",
+   "C|J2|readmit_window|s5_final_fresh_head|jev|ece|low",
+   "C|J2|readmit_window|s5_final_fresh_head|jev|ece|high",
+   "C|J2|readmit_window|s5_final_fresh_head|jev|ece|low|abs",
+   "C|J2|readmit_window|s5_final_fresh_head|jev|ece|high"
+  ]
+ },
+ {
+  "text": "- Sensitivity analyses. On readmission, v0.1 was better than Jev on all eight ranked metrics against Jev without its temperature and against Jev on the question bank's wording as well (Tables 5 and 6); so was the candidate, except ECE against Jev on the question bank's wording (no difference detected: -0.0152, -0.0321 to 0.0027). On PubMedQA the only sensitivity analysis is Jev without its temperature, above.",
+  "keys": [
+   "C|J2|readmit_window|s5_final_fresh_head|jev_base|ece|estimate",
+   "C|J2|readmit_window|s5_final_fresh_head|jev_base|ece|low",
+   "C|J2|readmit_window|s5_final_fresh_head|jev_base|ece|high"
+  ]
+ },
+ {
+  "text": "- J3 (Table 7). Jev's log loss was lower than that of Laya not fine-tuned, the other typed-decision model not trained on these questions, on every evaluation (Jev minus Laya -0.4624, -0.3933 and -0.1555), and lower than the prior's on PubMedQA (-0.5785; yes-or-no items -0.4106). Against LightGBM on readmission Jev was worse on all three metrics compared (AUROC within 30 days -0.0912, log loss 0.1334, ECE 0.0382).",
+  "keys": [
+   "C|J3|pubmedqa_answer|jev|laya_zeroshot|log_loss|estimate",
+   "C|J3|pubmedqa_yes_no|jev|laya_zeroshot|log_loss|estimate",
+   "C|J3|readmit_window|jev|laya_zeroshot|log_loss|estimate",
+   "C|J3|pubmedqa_answer|jev|prior|log_loss|estimate",
+   "C|J3|pubmedqa_yes_no|jev|prior|log_loss|estimate",
+   "C|J3|readmit_window|jev|lightgbm|auroc_30d|estimate",
+   "C|J3|readmit_window|jev|lightgbm|log_loss|estimate",
+   "C|J3|readmit_window|jev|lightgbm|ece|estimate"
+  ]
+ },
+ {
+  "text": "- Reported zeros (correction 3). Jev reported 0 for the right answer on 28 of the 500 PubMedQA test items and on 223 of the 6,998 readmission encounters with w1 (1 with base). Read as reported, the log loss without the temperature would be 1.9845 and 2.4859 instead of 0.7757 and 1.7966 (Table 10).",
+  "keys": [
+   "Z|pubmedqa_answer|jev|reported_zero_on_the_label",
+   "Z|pubmedqa_answer|jev|n",
+   "Z|readmit_window|jev|reported_zero_on_the_label",
+   "Z|readmit_window|jev|n",
+   "Z|readmit_window|jev_base|reported_zero_on_the_label",
+   "Z|pubmedqa_answer|jev|raw_log_loss_as_reported",
+   "Z|readmit_window|jev|raw_log_loss_as_reported",
+   "Z|pubmedqa_answer|jev|raw_log_loss_as_read",
+   "Z|readmit_window|jev|raw_log_loss_as_read"
+  ]
+ },
+ {
+  "text": "- J4 (descriptive). The session's 35,937 Jev requests (validation and test, every wording) were billed 22,351,346 input tokens, $0.9388. Jev's median latency per request, timed on the Mac with the network included, was 228.9 ms for PubMedQA and 231.8 ms for readmission. v0.1's model took a median 0.9255 s and 0.6094 s per record on the linked shell's CPU (4 threads, batch 1), measured with a substitute for the script J4 names (the note under Table 8). The two were measured on different machines and in different ways and are not compared statistically.",
+  "keys": [
+   "JT|requests",
+   "JT|input_tokens",
+   "JT|dollars",
+   "J4|pubmedqa_answer|latency_ms_median",
+   "J4|readmit_window|latency_ms_median",
+   "TF|pubmedqa_answer|seconds_per_record_median",
+   "TF|readmit_window|seconds_per_record_median",
+   "TF|pubmedqa_answer|threads",
+   "TF|pubmedqa_answer|batch"
+  ]
+ },
+ {
+  "text": "Jev's requests cover the whole session (validation and test, every wording), and its latency was timed on the Mac from opening a new connection for the request to reading its answer, network included; its 95th percentile is numpy's interpolated percentile. v0.1 was timed by src/eval/time_fiorillo.py, a substitute for the src/eval/run_laya_model.py that J4 names (step 10 was NOT BUILT as specified; docs/log.md and docs/closeout_session6.md), on the first 100 test records of each question, batch 1, 4 threads, with its own temperatures, on the linked shell's CPU (a Linux virtual machine on the Mac). Its timed loop covers the model's forward pass for one record; loading (16.27 s and 15.52 s), tokenizing and building the items, and one warm-up record were not counted, and its 95th percentile is the 95th of the 100 sorted times. Its probabilities matched v0.1's evaluation predictions for the same records to within 0.0014 and 0.0003. Different machines and conditions; not compared statistically.",
+  "keys": [
+   "TF|pubmedqa_answer|n_records",
+   "TF|pubmedqa_answer|batch",
+   "TF|pubmedqa_answer|threads",
+   "TF|pubmedqa_answer|load_seconds_not_counted",
+   "TF|readmit_window|load_seconds_not_counted",
+   "TF|pubmedqa_answer|n_records",
+   "TF|pubmedqa_answer|max_abs_difference_from_evaluation_probabilities",
+   "TF|readmit_window|max_abs_difference_from_evaluation_probabilities"
+  ]
+ },
+ {
+  "text": "Session 4's subgroup rule: sex, age band and race, groups of at least 100 test encounters. Race is not in the state sent to Jev. The rates and the calibration intercept and slope are for readmission within 30 days.",
+  "keys": [
+   "SET|subgroup_min_rows"
+  ]
+ },
+ {
+  "text": "As reported, a 0 on the right answer is clipped as metrics.py clips it, so each such item adds about 27.6 nats (derived); as read, correction 3 reads a reported 0 as 0.0025 and renormalizes the row. The as-read values are the jev-raw and jev_base-raw log losses of Tables 1 and 3.",
+  "keys": [
+   "D|clip_nats"
+  ]
+ }
+]

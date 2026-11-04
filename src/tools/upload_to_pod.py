@@ -61,7 +61,8 @@ DRIVER = "/root/eddm_s5/code/scripts/pod_session5.sh"
 DRIVER_COMMANDS = ("prepare", "timing", "decision", "mlm", "task", "long", "final", "freeze", "testpreds", "package",
                    "select", "text", "pilot", "labeler", "arm", "prepare_a", "correct_phase3",
                    "ei", "arm_a", "trees", "prepare_large", "large_validation", "calibrate", "smoke_large",
-                   "checks_s8", "pilot_long", "train", "tabicl", "biogpt", "all")
+                   "checks_s8", "pilot_long", "train", "tabicl", "biogpt", "all",
+                   "new_trials", "ei_checks", "pubmedqa_title", "base_order", "extractor")
 STAGING = "eddm_upload"
 
 

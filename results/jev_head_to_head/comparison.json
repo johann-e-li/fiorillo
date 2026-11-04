@@ -1,0 +1,3931 @@
+{
+ "created": "2026-09-29",
+ "source": "src/eval/compare_jev.py (docs/prompt_session6.md, COMPARISONS)",
+ "settings": {
+  "split": "test",
+  "resamples": 1000,
+  "seed": 20260927,
+  "interval": "95 percent, percentile, paired",
+  "ece_bins": 15,
+  "subgroup_min_rows": 100,
+  "framing": "a difference whose interval includes zero is reported as no difference detected, never as equivalence"
+ },
+ "contamination": "Known contamination: Jev's training data are not published; PubMedQA (2019) and the UCI data (2014) are public and may be in them, which would favor Jev; Laya's and ModernBERT's pretraining text may include PubMed pages; the notes of sessions 4 and 5 stand.",
+ "candidate_v0_2": "s5_final_fresh_head",
+ "systems": {
+  "pubmedqa_answer": [
+   "arm_laya",
+   "arm_laya-raw",
+   "laya_zeroshot",
+   "laya_zeroshot-raw",
+   "prior",
+   "jev",
+   "jev-raw",
+   "s5_final_fresh_head",
+   "s5_final_fresh_head-raw"
+  ],
+  "pubmedqa_yes_no": [
+   "arm_laya",
+   "arm_laya-raw",
+   "laya_zeroshot",
+   "laya_zeroshot-raw",
+   "prior",
+   "jev",
+   "jev-raw",
+   "s5_final_fresh_head",
+   "s5_final_fresh_head-raw"
+  ],
+  "readmit_window": [
+   "arm_laya",
+   "arm_laya-raw",
+   "laya_zeroshot",
+   "laya_zeroshot-raw",
+   "prior",
+   "lightgbm",
+   "jev",
+   "jev-raw",
+   "jev_base",
+   "jev_base-raw",
+   "s5_final_fresh_head",
+   "s5_final_fresh_head-raw"
+  ]
+ },
+ "missing_predictions": [
+  "jev_base on pubmedqa_answer (/sessions/rcw-01mjs5gbcyysnoiquner3vxs/mnt/ed-decision-model/results/jev_head_to_head/predictions/jev_base_pubmedqa_answer_test.csv)",
+  "jev_base-raw on pubmedqa_answer (/sessions/rcw-01mjs5gbcyysnoiquner3vxs/mnt/ed-decision-model/results/jev_head_to_head/predictions/jev_base-raw_pubmedqa_answer_test.csv)",
+  "jev_base on pubmedqa_yes_no (/sessions/rcw-01mjs5gbcyysnoiquner3vxs/mnt/ed-decision-model/results/jev_head_to_head/predictions/jev_base_pubmedqa_answer_test.csv)",
+  "jev_base-raw on pubmedqa_yes_no (/sessions/rcw-01mjs5gbcyysnoiquner3vxs/mnt/ed-decision-model/results/jev_head_to_head/predictions/jev_base-raw_pubmedqa_answer_test.csv)"
+ ],
+ "decision_weights_readmit_window": {
+  "arm_laya": {
+   "weights": [
+    1.0,
+    1.681793,
+    3.668016
+   ],
+   "validation_macro_f1": 0.426785
+  },
+  "arm_laya-raw": {
+   "weights": [
+    1.0,
+    1.834008,
+    4.362031
+   ],
+   "validation_macro_f1": 0.429094
+  },
+  "laya_zeroshot": {
+   "weights": [
+    1.0,
+    0.917004,
+    0.840896
+   ],
+   "validation_macro_f1": 0.314912
+  },
+  "laya_zeroshot-raw": {
+   "weights": [
+    1.0,
+    0.385553,
+    0.25
+   ],
+   "validation_macro_f1": 0.331183
+  },
+  "prior": {
+   "weights": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "validation_macro_f1": 0.248161
+  },
+  "lightgbm": {
+   "weights": [
+    1.0,
+    1.542211,
+    3.084422
+   ],
+   "validation_macro_f1": 0.445119
+  },
+  "jev": {
+   "weights": [
+    1.0,
+    2.828427,
+    2.0
+   ],
+   "validation_macro_f1": 0.347551
+  },
+  "jev-raw": {
+   "weights": [
+    1.0,
+    1.0,
+    16.0
+   ],
+   "validation_macro_f1": 0.298918
+  },
+  "jev_base": {
+   "weights": [
+    1.0,
+    2.828427,
+    1.834008
+   ],
+   "validation_macro_f1": 0.369912
+  },
+  "jev_base-raw": {
+   "weights": [
+    1.0,
+    1.0,
+    12.337687
+   ],
+   "validation_macro_f1": 0.299855
+  },
+  "s5_final_fresh_head": {
+   "weights": [
+    1.0,
+    1.834008,
+    4.362031
+   ],
+   "validation_macro_f1": 0.430732
+  },
+  "s5_final_fresh_head-raw": {
+   "weights": [
+    1.0,
+    2.0,
+    5.187358
+   ],
+   "validation_macro_f1": 0.432553
+  }
+ },
+ "metrics": {
+  "pubmedqa_answer": {
+   "arm_laya": {
+    "n": 500,
+    "log_loss": {
+     "estimate": 0.742808,
+     "low": 0.669808,
+     "high": 0.816414
+    },
+    "brier": {
+     "estimate": 0.41381,
+     "low": 0.368633,
+     "high": 0.458223
+    },
+    "ece": {
+     "estimate": 0.027569,
+     "low": 0.030068,
+     "high": 0.081787
+    },
+    "accuracy": {
+     "estimate": 0.714,
+     "low": 0.672,
+     "high": 0.756
+    },
+    "macro_f1": {
+     "estimate": 0.500519,
+     "low": 0.474432,
+     "high": 0.525804
+    }
+   },
+   "arm_laya-raw": {
+    "n": 500,
+    "log_loss": {
+     "estimate": 0.874871,
+     "low": 0.751419,
+     "high": 0.997549
+    },
+    "brier": {
+     "estimate": 0.443163,
+     "low": 0.382447,
+     "high": 0.500358
+    },
+    "ece": {
+     "estimate": 0.137079,
+     "low": 0.108353,
+     "high": 0.180494
+    },
+    "accuracy": {
+     "estimate": 0.714,
+     "low": 0.672,
+     "high": 0.756
+    },
+    "macro_f1": {
+     "estimate": 0.500519,
+     "low": 0.474432,
+     "high": 0.525804
+    }
+   },
+   "laya_zeroshot": {
+    "n": 500,
+    "log_loss": {
+     "estimate": 1.04309,
+     "low": 1.02066,
+     "high": 1.067394
+    },
+    "brier": {
+     "estimate": 0.624971,
+     "low": 0.609806,
+     "high": 0.641753
+    },
+    "ece": {
+     "estimate": 0.079733,
+     "low": 0.044014,
+     "high": 0.120805
+    },
+    "accuracy": {
+     "estimate": 0.514,
+     "low": 0.47,
+     "high": 0.552
+    },
+    "macro_f1": {
+     "estimate": 0.288858,
+     "low": 0.251825,
+     "high": 0.326688
+    }
+   },
+   "laya_zeroshot-raw": {
+    "n": 500,
+    "log_loss": {
+     "estimate": 1.356408,
+     "low": 1.245174,
+     "high": 1.47222
+    },
+    "brier": {
+     "estimate": 0.719333,
+     "low": 0.662682,
+     "high": 0.780247
+    },
+    "ece": {
+     "estimate": 0.245836,
+     "low": 0.20784,
+     "high": 0.293221
+    },
+    "accuracy": {
+     "estimate": 0.514,
+     "low": 0.47,
+     "high": 0.552
+    },
+    "macro_f1": {
+     "estimate": 0.288858,
+     "low": 0.251825,
+     "high": 0.326688
+    }
+   },
+   "prior": {
+    "n": 500,
+    "log_loss": {
+     "estimate": 1.159279,
+     "low": 1.040141,
+     "high": 1.29205
+    },
+    "brier": {
+     "estimate": 0.585499,
+     "low": 0.550341,
+     "high": 0.620792
+    },
+    "ece": {
+     "estimate": 0.064627,
+     "low": 0.022627,
+     "high": 0.108627
+    },
+    "accuracy": {
+     "estimate": 0.552,
+     "low": 0.508,
+     "high": 0.594
+    },
+    "macro_f1": {
+     "estimate": 0.237113,
+     "low": 0.22458,
+     "high": 0.248432
+    }
+   },
+   "jev": {
+    "n": 500,
+    "log_loss": {
+     "estimate": 0.580739,
+     "low": 0.50848,
+     "high": 0.65384
+    },
+    "brier": {
+     "estimate": 0.311067,
+     "low": 0.265921,
+     "high": 0.354542
+    },
+    "ece": {
+     "estimate": 0.046674,
+     "low": 0.034198,
+     "high": 0.083402
+    },
+    "accuracy": {
+     "estimate": 0.776,
+     "low": 0.74,
+     "high": 0.814
+    },
+    "macro_f1": {
+     "estimate": 0.603236,
+     "low": 0.566388,
+     "high": 0.64358
+    }
+   },
+   "jev-raw": {
+    "n": 500,
+    "log_loss": {
+     "estimate": 0.775674,
+     "low": 0.629729,
+     "high": 0.923469
+    },
+    "brier": {
+     "estimate": 0.346268,
+     "low": 0.287798,
+     "high": 0.403074
+    },
+    "ece": {
+     "estimate": 0.144359,
+     "low": 0.114018,
+     "high": 0.17798
+    },
+    "accuracy": {
+     "estimate": 0.776,
+     "low": 0.74,
+     "high": 0.814
+    },
+    "macro_f1": {
+     "estimate": 0.603236,
+     "low": 0.566388,
+     "high": 0.64358
+    }
+   },
+   "s5_final_fresh_head": {
+    "n": 500,
+    "log_loss": {
+     "estimate": 0.724769,
+     "low": 0.649557,
+     "high": 0.801055
+    },
+    "brier": {
+     "estimate": 0.407495,
+     "low": 0.360747,
+     "high": 0.454491
+    },
+    "ece": {
+     "estimate": 0.054821,
+     "low": 0.040026,
+     "high": 0.100769
+    },
+    "accuracy": {
+     "estimate": 0.712,
+     "low": 0.672,
+     "high": 0.752
+    },
+    "macro_f1": {
+     "estimate": 0.499774,
+     "low": 0.474723,
+     "high": 0.52423
+    }
+   },
+   "s5_final_fresh_head-raw": {
+    "n": 500,
+    "log_loss": {
+     "estimate": 0.794896,
+     "low": 0.685423,
+     "high": 0.901291
+    },
+    "brier": {
+     "estimate": 0.429352,
+     "low": 0.372793,
+     "high": 0.487246
+    },
+    "ece": {
+     "estimate": 0.121047,
+     "low": 0.096073,
+     "high": 0.165669
+    },
+    "accuracy": {
+     "estimate": 0.712,
+     "low": 0.672,
+     "high": 0.752
+    },
+    "macro_f1": {
+     "estimate": 0.499774,
+     "low": 0.474723,
+     "high": 0.52423
+    }
+   }
+  },
+  "pubmedqa_yes_no": {
+   "arm_laya": {
+    "n": 445,
+    "log_loss": {
+     "estimate": 0.441179,
+     "low": 0.39663,
+     "high": 0.483858
+    },
+    "brier": {
+     "estimate": 0.283342,
+     "low": 0.247459,
+     "high": 0.317643
+    },
+    "ece": {
+     "estimate": 0.04386,
+     "low": 0.032935,
+     "high": 0.085006
+    },
+    "accuracy": {
+     "estimate": 0.802247,
+     "low": 0.764045,
+     "high": 0.838202
+    },
+    "macro_f1": {
+     "estimate": 0.79766,
+     "low": 0.759661,
+     "high": 0.832918
+    }
+   },
+   "arm_laya-raw": {
+    "n": 445,
+    "log_loss": {
+     "estimate": 0.461604,
+     "low": 0.390638,
+     "high": 0.532666
+    },
+    "brier": {
+     "estimate": 0.29336,
+     "low": 0.24598,
+     "high": 0.341177
+    },
+    "ece": {
+     "estimate": 0.076881,
+     "low": 0.055209,
+     "high": 0.112978
+    },
+    "accuracy": {
+     "estimate": 0.802247,
+     "low": 0.764045,
+     "high": 0.838202
+    },
+    "macro_f1": {
+     "estimate": 0.79766,
+     "low": 0.759661,
+     "high": 0.832918
+    }
+   },
+   "laya_zeroshot": {
+    "n": 445,
+    "log_loss": {
+     "estimate": 0.64673,
+     "low": 0.622034,
+     "high": 0.673382
+    },
+    "brier": {
+     "estimate": 0.455114,
+     "low": 0.431359,
+     "high": 0.480776
+    },
+    "ece": {
+     "estimate": 0.039072,
+     "low": 0.020605,
+     "high": 0.086112
+    },
+    "accuracy": {
+     "estimate": 0.638202,
+     "low": 0.593258,
+     "high": 0.683146
+    },
+    "macro_f1": {
+     "estimate": 0.455009,
+     "low": 0.414476,
+     "high": 0.495765
+    }
+   },
+   "laya_zeroshot-raw": {
+    "n": 445,
+    "log_loss": {
+     "estimate": 1.042131,
+     "low": 0.908059,
+     "high": 1.171424
+    },
+    "brier": {
+     "estimate": 0.613832,
+     "low": 0.540255,
+     "high": 0.691242
+    },
+    "ece": {
+     "estimate": 0.282886,
+     "low": 0.239901,
+     "high": 0.331948
+    },
+    "accuracy": {
+     "estimate": 0.638202,
+     "low": 0.593258,
+     "high": 0.683146
+    },
+    "macro_f1": {
+     "estimate": 0.455009,
+     "low": 0.414476,
+     "high": 0.495765
+    }
+   },
+   "prior": {
+    "n": 445,
+    "log_loss": {
+     "estimate": 0.663954,
+     "low": 0.641887,
+     "high": 0.686021
+    },
+    "brier": {
+     "estimate": 0.471092,
+     "low": 0.449458,
+     "high": 0.492726
+    },
+    "ece": {
+     "estimate": 0.000116,
+     "low": 0.000116,
+     "high": 0.05157
+    },
+    "accuracy": {
+     "estimate": 0.620225,
+     "low": 0.575281,
+     "high": 0.665169
+    },
+    "macro_f1": {
+     "estimate": 0.382802,
+     "low": 0.365193,
+     "high": 0.39946
+    }
+   },
+   "jev": {
+    "n": 445,
+    "log_loss": {
+     "estimate": 0.253398,
+     "low": 0.205989,
+     "high": 0.306524
+    },
+    "brier": {
+     "estimate": 0.14016,
+     "low": 0.106883,
+     "high": 0.178337
+    },
+    "ece": {
+     "estimate": 0.046098,
+     "low": 0.031803,
+     "high": 0.072084
+    },
+    "accuracy": {
+     "estimate": 0.910112,
+     "low": 0.883146,
+     "high": 0.934831
+    },
+    "macro_f1": {
+     "estimate": 0.904813,
+     "low": 0.875729,
+     "high": 0.931517
+    }
+   },
+   "jev-raw": {
+    "n": 445,
+    "log_loss": {
+     "estimate": 0.322464,
+     "low": 0.22662,
+     "high": 0.428796
+    },
+    "brier": {
+     "estimate": 0.148749,
+     "low": 0.106959,
+     "high": 0.194912
+    },
+    "ece": {
+     "estimate": 0.062588,
+     "low": 0.042026,
+     "high": 0.089757
+    },
+    "accuracy": {
+     "estimate": 0.910112,
+     "low": 0.883146,
+     "high": 0.934831
+    },
+    "macro_f1": {
+     "estimate": 0.904813,
+     "low": 0.875729,
+     "high": 0.931517
+    }
+   },
+   "s5_final_fresh_head": {
+    "n": 445,
+    "log_loss": {
+     "estimate": 0.42801,
+     "low": 0.375766,
+     "high": 0.484711
+    },
+    "brier": {
+     "estimate": 0.276471,
+     "low": 0.236527,
+     "high": 0.318194
+    },
+    "ece": {
+     "estimate": 0.049524,
+     "low": 0.032506,
+     "high": 0.086689
+    },
+    "accuracy": {
+     "estimate": 0.8,
+     "low": 0.764045,
+     "high": 0.835955
+    },
+    "macro_f1": {
+     "estimate": 0.797231,
+     "low": 0.760245,
+     "high": 0.83434
+    }
+   },
+   "s5_final_fresh_head-raw": {
+    "n": 445,
+    "log_loss": {
+     "estimate": 0.466695,
+     "low": 0.393977,
+     "high": 0.548395
+    },
+    "brier": {
+     "estimate": 0.291206,
+     "low": 0.243292,
+     "high": 0.34157
+    },
+    "ece": {
+     "estimate": 0.082108,
+     "low": 0.057899,
+     "high": 0.121047
+    },
+    "accuracy": {
+     "estimate": 0.8,
+     "low": 0.764045,
+     "high": 0.835955
+    },
+    "macro_f1": {
+     "estimate": 0.797231,
+     "low": 0.760245,
+     "high": 0.83434
+    }
+   }
+  },
+  "readmit_window": {
+   "arm_laya": {
+    "n": 6998,
+    "log_loss": {
+     "estimate": 0.852353,
+     "low": 0.838387,
+     "high": 0.866234
+    },
+    "brier": {
+     "estimate": 0.514852,
+     "low": 0.50627,
+     "high": 0.523738
+    },
+    "ece": {
+     "estimate": 0.016885,
+     "low": 0.010068,
+     "high": 0.029545
+    },
+    "accuracy": {
+     "estimate": 0.604458,
+     "low": 0.593452,
+     "high": 0.616033
+    },
+    "macro_f1": {
+     "estimate": 0.293383,
+     "low": 0.286323,
+     "high": 0.300236
+    },
+    "macro_f1_tuned": {
+     "estimate": 0.426052,
+     "low": 0.412501,
+     "high": 0.440872
+    },
+    "quadratic_weighted_kappa": {
+     "estimate": 0.053685,
+     "low": 0.042249,
+     "high": 0.065671
+    },
+    "auroc_30d": {
+     "estimate": 0.642349,
+     "low": 0.618451,
+     "high": 0.666095
+    },
+    "calibration_intercept_30d": {
+     "estimate": -0.095655,
+     "low": -0.178132,
+     "high": -0.010297
+    },
+    "calibration_slope_30d": {
+     "estimate": 1.188288,
+     "low": 1.006405,
+     "high": 1.375559
+    }
+   },
+   "arm_laya-raw": {
+    "n": 6998,
+    "log_loss": {
+     "estimate": 0.853081,
+     "low": 0.837457,
+     "high": 0.868439
+    },
+    "brier": {
+     "estimate": 0.515877,
+     "low": 0.50654,
+     "high": 0.525526
+    },
+    "ece": {
+     "estimate": 0.030344,
+     "low": 0.021949,
+     "high": 0.04255
+    },
+    "accuracy": {
+     "estimate": 0.604458,
+     "low": 0.593452,
+     "high": 0.616033
+    },
+    "macro_f1": {
+     "estimate": 0.293383,
+     "low": 0.286323,
+     "high": 0.300236
+    },
+    "macro_f1_tuned": {
+     "estimate": 0.427218,
+     "low": 0.413872,
+     "high": 0.441199
+    },
+    "quadratic_weighted_kappa": {
+     "estimate": 0.053685,
+     "low": 0.042249,
+     "high": 0.065671
+    },
+    "auroc_30d": {
+     "estimate": 0.6422,
+     "low": 0.618401,
+     "high": 0.666113
+    },
+    "calibration_intercept_30d": {
+     "estimate": 0.075115,
+     "low": -0.007609,
+     "high": 0.160528
+    },
+    "calibration_slope_30d": {
+     "estimate": 1.060846,
+     "low": 0.898048,
+     "high": 1.229019
+    }
+   },
+   "laya_zeroshot": {
+    "n": 6998,
+    "log_loss": {
+     "estimate": 1.128898,
+     "low": 1.12767,
+     "high": 1.130036
+    },
+    "brier": {
+     "estimate": 0.686603,
+     "low": 0.685799,
+     "high": 0.687346
+    },
+    "ece": {
+     "estimate": 0.220694,
+     "low": 0.212471,
+     "high": 0.2285
+    },
+    "accuracy": {
+     "estimate": 0.129608,
+     "low": 0.121888,
+     "high": 0.137897
+    },
+    "macro_f1": {
+     "estimate": 0.131228,
+     "low": 0.122776,
+     "high": 0.139543
+    },
+    "macro_f1_tuned": {
+     "estimate": 0.313783,
+     "low": 0.305372,
+     "high": 0.322969
+    },
+    "quadratic_weighted_kappa": {
+     "estimate": -0.00331,
+     "low": -0.008562,
+     "high": 0.001821
+    },
+    "auroc_30d": {
+     "estimate": 0.509916,
+     "low": 0.486803,
+     "high": 0.533014
+    },
+    "calibration_intercept_30d": {
+     "estimate": -1.730888,
+     "low": -1.813643,
+     "high": -1.646793
+    },
+    "calibration_slope_30d": {
+     "estimate": 1.025576,
+     "low": -1.627511,
+     "high": 3.668233
+    }
+   },
+   "laya_zeroshot-raw": {
+    "n": 6998,
+    "log_loss": {
+     "estimate": 1.513546,
+     "low": 1.50045,
+     "high": 1.525033
+    },
+    "brier": {
+     "estimate": 0.891244,
+     "low": 0.884544,
+     "high": 0.897212
+    },
+    "ece": {
+     "estimate": 0.362989,
+     "low": 0.354602,
+     "high": 0.371106
+    },
+    "accuracy": {
+     "estimate": 0.129608,
+     "low": 0.121888,
+     "high": 0.137897
+    },
+    "macro_f1": {
+     "estimate": 0.131228,
+     "low": 0.122776,
+     "high": 0.139543
+    },
+    "macro_f1_tuned": {
+     "estimate": 0.332288,
+     "low": 0.321801,
+     "high": 0.342858
+    },
+    "quadratic_weighted_kappa": {
+     "estimate": -0.00331,
+     "low": -0.008562,
+     "high": 0.001821
+    },
+    "auroc_30d": {
+     "estimate": 0.508421,
+     "low": 0.484871,
+     "high": 0.531224
+    },
+    "calibration_intercept_30d": {
+     "estimate": -2.313827,
+     "low": -2.40051,
+     "high": -2.229974
+    },
+    "calibration_slope_30d": {
+     "estimate": 0.08822,
+     "low": -0.196585,
+     "high": 0.362324
+    }
+   },
+   "prior": {
+    "n": 6998,
+    "log_loss": {
+     "estimate": 0.886096,
+     "low": 0.873382,
+     "high": 0.898439
+    },
+    "brier": {
+     "estimate": 0.537695,
+     "low": 0.529761,
+     "high": 0.545345
+    },
+    "ece": {
+     "estimate": 0.001669,
+     "low": 0.000189,
+     "high": 0.012675
+    },
+    "accuracy": {
+     "estimate": 0.59417,
+     "low": 0.582877,
+     "high": 0.604744
+    },
+    "macro_f1": {
+     "estimate": 0.248476,
+     "low": 0.245493,
+     "high": 0.251232
+    },
+    "macro_f1_tuned": {
+     "estimate": 0.248476,
+     "low": 0.245493,
+     "high": 0.251232
+    },
+    "quadratic_weighted_kappa": {
+     "estimate": 0.0,
+     "low": 0.0,
+     "high": 0.0
+    },
+    "auroc_30d": {
+     "estimate": 0.5,
+     "low": 0.5,
+     "high": 0.5
+    },
+    "calibration_intercept_30d": {
+     "estimate": -0.029918,
+     "low": -0.111998,
+     "high": 0.05365
+    },
+    "calibration_slope_30d": {
+     "estimate": null,
+     "low": null,
+     "high": null
+    }
+   },
+   "lightgbm": {
+    "n": 6998,
+    "log_loss": {
+     "estimate": 0.839976,
+     "low": 0.825446,
+     "high": 0.853777
+    },
+    "brier": {
+     "estimate": 0.505876,
+     "low": 0.496938,
+     "high": 0.51477
+    },
+    "ece": {
+     "estimate": 0.006558,
+     "low": 0.007077,
+     "high": 0.021409
+    },
+    "accuracy": {
+     "estimate": 0.609603,
+     "low": 0.597456,
+     "high": 0.621606
+    },
+    "macro_f1": {
+     "estimate": 0.349382,
+     "low": 0.339578,
+     "high": 0.359309
+    },
+    "macro_f1_tuned": {
+     "estimate": 0.441682,
+     "low": 0.428486,
+     "high": 0.45641
+    },
+    "quadratic_weighted_kappa": {
+     "estimate": 0.108113,
+     "low": 0.091197,
+     "high": 0.126239
+    },
+    "auroc_30d": {
+     "estimate": 0.646855,
+     "low": 0.622621,
+     "high": 0.671493
+    },
+    "calibration_intercept_30d": {
+     "estimate": -0.030582,
+     "low": -0.117061,
+     "high": 0.054874
+    },
+    "calibration_slope_30d": {
+     "estimate": 0.97815,
+     "low": 0.824001,
+     "high": 1.129168
+    }
+   },
+   "jev": {
+    "n": 6998,
+    "log_loss": {
+     "estimate": 0.973386,
+     "low": 0.961762,
+     "high": 0.98562
+    },
+    "brier": {
+     "estimate": 0.569027,
+     "low": 0.560843,
+     "high": 0.577458
+    },
+    "ece": {
+     "estimate": 0.044776,
+     "low": 0.033281,
+     "high": 0.055863
+    },
+    "accuracy": {
+     "estimate": 0.59417,
+     "low": 0.582877,
+     "high": 0.604744
+    },
+    "macro_f1": {
+     "estimate": 0.248476,
+     "low": 0.245493,
+     "high": 0.251232
+    },
+    "macro_f1_tuned": {
+     "estimate": 0.351789,
+     "low": 0.339393,
+     "high": 0.364585
+    },
+    "quadratic_weighted_kappa": {
+     "estimate": 0.0,
+     "low": 0.0,
+     "high": 0.0
+    },
+    "auroc_30d": {
+     "estimate": 0.555613,
+     "low": 0.530435,
+     "high": 0.58023
+    },
+    "calibration_intercept_30d": {
+     "estimate": -1.181542,
+     "low": -1.264743,
+     "high": -1.097102
+    },
+    "calibration_slope_30d": {
+     "estimate": 1.535587,
+     "low": 1.028617,
+     "high": 2.026603
+    }
+   },
+   "jev-raw": {
+    "n": 6998,
+    "log_loss": {
+     "estimate": 1.796635,
+     "low": 1.746627,
+     "high": 1.848839
+    },
+    "brier": {
+     "estimate": 0.761257,
+     "low": 0.741103,
+     "high": 0.782641
+    },
+    "ece": {
+     "estimate": 0.363225,
+     "low": 0.352755,
+     "high": 0.374744
+    },
+    "accuracy": {
+     "estimate": 0.59417,
+     "low": 0.582877,
+     "high": 0.604744
+    },
+    "macro_f1": {
+     "estimate": 0.248476,
+     "low": 0.245493,
+     "high": 0.251232
+    },
+    "macro_f1_tuned": {
+     "estimate": 0.302781,
+     "low": 0.292175,
+     "high": 0.312811
+    },
+    "quadratic_weighted_kappa": {
+     "estimate": 0.0,
+     "low": 0.0,
+     "high": 0.0
+    },
+    "auroc_30d": {
+     "estimate": 0.56837,
+     "low": 0.54406,
+     "high": 0.591978
+    },
+    "calibration_intercept_30d": {
+     "estimate": 1.177922,
+     "low": 1.079554,
+     "high": 1.27094
+    },
+    "calibration_slope_30d": {
+     "estimate": 0.325908,
+     "low": 0.22811,
+     "high": 0.419756
+    }
+   },
+   "jev_base": {
+    "n": 6998,
+    "log_loss": {
+     "estimate": 0.984931,
+     "low": 0.974022,
+     "high": 0.996831
+    },
+    "brier": {
+     "estimate": 0.575559,
+     "low": 0.568,
+     "high": 0.583519
+    },
+    "ece": {
+     "estimate": 0.049264,
+     "low": 0.03827,
+     "high": 0.060888
+    },
+    "accuracy": {
+     "estimate": 0.594313,
+     "low": 0.58302,
+     "high": 0.60503
+    },
+    "macro_f1": {
+     "estimate": 0.249614,
+     "low": 0.245947,
+     "high": 0.253433
+    },
+    "macro_f1_tuned": {
+     "estimate": 0.380212,
+     "low": 0.367493,
+     "high": 0.392269
+    },
+    "quadratic_weighted_kappa": {
+     "estimate": 0.001726,
+     "low": 0.0,
+     "high": 0.004834
+    },
+    "auroc_30d": {
+     "estimate": 0.572567,
+     "low": 0.547803,
+     "high": 0.595802
+    },
+    "calibration_intercept_30d": {
+     "estimate": -1.254113,
+     "low": -1.337188,
+     "high": -1.169236
+    },
+    "calibration_slope_30d": {
+     "estimate": 1.666321,
+     "low": 1.198056,
+     "high": 2.11236
+    }
+   },
+   "jev_base-raw": {
+    "n": 6998,
+    "log_loss": {
+     "estimate": 1.552002,
+     "low": 1.511975,
+     "high": 1.594782
+    },
+    "brier": {
+     "estimate": 0.728272,
+     "low": 0.709108,
+     "high": 0.748421
+    },
+    "ece": {
+     "estimate": 0.326772,
+     "low": 0.316358,
+     "high": 0.337961
+    },
+    "accuracy": {
+     "estimate": 0.594313,
+     "low": 0.58302,
+     "high": 0.60503
+    },
+    "macro_f1": {
+     "estimate": 0.249614,
+     "low": 0.245947,
+     "high": 0.253433
+    },
+    "macro_f1_tuned": {
+     "estimate": 0.296769,
+     "low": 0.288407,
+     "high": 0.305162
+    },
+    "quadratic_weighted_kappa": {
+     "estimate": 0.001726,
+     "low": 0.0,
+     "high": 0.004834
+    },
+    "auroc_30d": {
+     "estimate": 0.575441,
+     "low": 0.550984,
+     "high": 0.599394
+    },
+    "calibration_intercept_30d": {
+     "estimate": 0.449625,
+     "low": 0.35688,
+     "high": 0.538097
+    },
+    "calibration_slope_30d": {
+     "estimate": 0.409931,
+     "low": 0.295395,
+     "high": 0.520461
+    }
+   },
+   "s5_final_fresh_head": {
+    "n": 6998,
+    "log_loss": {
+     "estimate": 0.854202,
+     "low": 0.84037,
+     "high": 0.867395
+    },
+    "brier": {
+     "estimate": 0.516522,
+     "low": 0.507992,
+     "high": 0.525187
+    },
+    "ece": {
+     "estimate": 0.034027,
+     "low": 0.023953,
+     "high": 0.046485
+    },
+    "accuracy": {
+     "estimate": 0.601886,
+     "low": 0.590454,
+     "high": 0.613182
+    },
+    "macro_f1": {
+     "estimate": 0.28936,
+     "low": 0.282556,
+     "high": 0.296881
+    },
+    "macro_f1_tuned": {
+     "estimate": 0.425969,
+     "low": 0.412588,
+     "high": 0.44043
+    },
+    "quadratic_weighted_kappa": {
+     "estimate": 0.045926,
+     "low": 0.035663,
+     "high": 0.057321
+    },
+    "auroc_30d": {
+     "estimate": 0.640818,
+     "low": 0.616341,
+     "high": 0.6649
+    },
+    "calibration_intercept_30d": {
+     "estimate": -0.07439,
+     "low": -0.15681,
+     "high": 0.012162
+    },
+    "calibration_slope_30d": {
+     "estimate": 1.145024,
+     "low": 0.968341,
+     "high": 1.309539
+    }
+   },
+   "s5_final_fresh_head-raw": {
+    "n": 6998,
+    "log_loss": {
+     "estimate": 0.855106,
+     "low": 0.839778,
+     "high": 0.869858
+    },
+    "brier": {
+     "estimate": 0.517579,
+     "low": 0.508251,
+     "high": 0.526993
+    },
+    "ece": {
+     "estimate": 0.040922,
+     "low": 0.03229,
+     "high": 0.05243
+    },
+    "accuracy": {
+     "estimate": 0.601886,
+     "low": 0.590454,
+     "high": 0.613182
+    },
+    "macro_f1": {
+     "estimate": 0.28936,
+     "low": 0.282556,
+     "high": 0.296881
+    },
+    "macro_f1_tuned": {
+     "estimate": 0.42759,
+     "low": 0.413896,
+     "high": 0.442144
+    },
+    "quadratic_weighted_kappa": {
+     "estimate": 0.045926,
+     "low": 0.035663,
+     "high": 0.057321
+    },
+    "auroc_30d": {
+     "estimate": 0.640784,
+     "low": 0.616172,
+     "high": 0.664961
+    },
+    "calibration_intercept_30d": {
+     "estimate": 0.105998,
+     "low": 0.023264,
+     "high": 0.192878
+    },
+    "calibration_slope_30d": {
+     "estimate": 1.021786,
+     "low": 0.863992,
+     "high": 1.168519
+    }
+   }
+  }
+ },
+ "comparisons": [
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_answer",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": 0.162069,
+    "low": 0.102994,
+    "high": 0.22296
+   },
+   "n": 500,
+   "system_estimate": 0.742808,
+   "reference_estimate": 0.580739,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_answer",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "brier",
+   "difference": {
+    "estimate": 0.102743,
+    "low": 0.064978,
+    "high": 0.14057
+   },
+   "n": 500,
+   "system_estimate": 0.41381,
+   "reference_estimate": 0.311067,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_answer",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.019105,
+    "low": -0.039185,
+    "high": 0.02827
+   },
+   "n": 500,
+   "system_estimate": 0.027569,
+   "reference_estimate": 0.046674,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_answer",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": -0.062,
+    "low": -0.1,
+    "high": -0.024
+   },
+   "n": 500,
+   "system_estimate": 0.714,
+   "reference_estimate": 0.776,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_answer",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": -0.102718,
+    "low": -0.147126,
+    "high": -0.059406
+   },
+   "n": 500,
+   "system_estimate": 0.500519,
+   "reference_estimate": 0.603236,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_answer",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": 0.14403,
+    "low": 0.085996,
+    "high": 0.207081
+   },
+   "n": 500,
+   "system_estimate": 0.724769,
+   "reference_estimate": 0.580739,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_answer",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "brier",
+   "difference": {
+    "estimate": 0.096427,
+    "low": 0.060423,
+    "high": 0.134951
+   },
+   "n": 500,
+   "system_estimate": 0.407495,
+   "reference_estimate": 0.311067,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_answer",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "ece",
+   "difference": {
+    "estimate": 0.008148,
+    "low": -0.028278,
+    "high": 0.049881
+   },
+   "n": 500,
+   "system_estimate": 0.054821,
+   "reference_estimate": 0.046674,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_answer",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": -0.064,
+    "low": -0.102,
+    "high": -0.028
+   },
+   "n": 500,
+   "system_estimate": 0.712,
+   "reference_estimate": 0.776,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_answer",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": -0.103462,
+    "low": -0.146157,
+    "high": -0.063273
+   },
+   "n": 500,
+   "system_estimate": 0.499774,
+   "reference_estimate": 0.603236,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_answer",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.032866,
+    "low": -0.144473,
+    "high": 0.07874
+   },
+   "n": 500,
+   "system_estimate": 0.742808,
+   "reference_estimate": 0.775674,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_answer",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "brier",
+   "difference": {
+    "estimate": 0.067542,
+    "low": 0.021184,
+    "high": 0.111619
+   },
+   "n": 500,
+   "system_estimate": 0.41381,
+   "reference_estimate": 0.346268,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_answer",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.11679,
+    "low": -0.130643,
+    "high": -0.050516
+   },
+   "n": 500,
+   "system_estimate": 0.027569,
+   "reference_estimate": 0.144359,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_answer",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": -0.062,
+    "low": -0.1,
+    "high": -0.024
+   },
+   "n": 500,
+   "system_estimate": 0.714,
+   "reference_estimate": 0.776,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_answer",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": -0.102718,
+    "low": -0.147126,
+    "high": -0.059406
+   },
+   "n": 500,
+   "system_estimate": 0.500519,
+   "reference_estimate": 0.603236,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_answer",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.050905,
+    "low": -0.15673,
+    "high": 0.062958
+   },
+   "n": 500,
+   "system_estimate": 0.724769,
+   "reference_estimate": 0.775674,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_answer",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "brier",
+   "difference": {
+    "estimate": 0.061227,
+    "low": 0.016271,
+    "high": 0.108947
+   },
+   "n": 500,
+   "system_estimate": 0.407495,
+   "reference_estimate": 0.346268,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_answer",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.089537,
+    "low": -0.112976,
+    "high": -0.04022
+   },
+   "n": 500,
+   "system_estimate": 0.054821,
+   "reference_estimate": 0.144359,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_answer",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": -0.064,
+    "low": -0.102,
+    "high": -0.028
+   },
+   "n": 500,
+   "system_estimate": 0.712,
+   "reference_estimate": 0.776,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_answer",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": -0.103462,
+    "low": -0.146157,
+    "high": -0.063273
+   },
+   "n": 500,
+   "system_estimate": 0.499774,
+   "reference_estimate": 0.603236,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": 0.187782,
+    "low": 0.130486,
+    "high": 0.237135
+   },
+   "n": 445,
+   "system_estimate": 0.441179,
+   "reference_estimate": 0.253398,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "brier",
+   "difference": {
+    "estimate": 0.143182,
+    "low": 0.100938,
+    "high": 0.179673
+   },
+   "n": 445,
+   "system_estimate": 0.283342,
+   "reference_estimate": 0.14016,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.002238,
+    "low": -0.026108,
+    "high": 0.040991
+   },
+   "n": 445,
+   "system_estimate": 0.04386,
+   "reference_estimate": 0.046098,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": -0.107865,
+    "low": -0.14382,
+    "high": -0.069663
+   },
+   "n": 445,
+   "system_estimate": 0.802247,
+   "reference_estimate": 0.910112,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": -0.107152,
+    "low": -0.143394,
+    "high": -0.068035
+   },
+   "n": 445,
+   "system_estimate": 0.79766,
+   "reference_estimate": 0.904813,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": 0.174613,
+    "low": 0.116988,
+    "high": 0.229272
+   },
+   "n": 445,
+   "system_estimate": 0.42801,
+   "reference_estimate": 0.253398,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "brier",
+   "difference": {
+    "estimate": 0.136311,
+    "low": 0.094131,
+    "high": 0.177499
+   },
+   "n": 445,
+   "system_estimate": 0.276471,
+   "reference_estimate": 0.14016,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "ece",
+   "difference": {
+    "estimate": 0.003426,
+    "low": -0.026371,
+    "high": 0.043178
+   },
+   "n": 445,
+   "system_estimate": 0.049524,
+   "reference_estimate": 0.046098,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": -0.110112,
+    "low": -0.148315,
+    "high": -0.069663
+   },
+   "n": 445,
+   "system_estimate": 0.8,
+   "reference_estimate": 0.910112,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": -0.107582,
+    "low": -0.14603,
+    "high": -0.06843
+   },
+   "n": 445,
+   "system_estimate": 0.797231,
+   "reference_estimate": 0.904813,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": 0.118715,
+    "low": 0.015098,
+    "high": 0.211764
+   },
+   "n": 445,
+   "system_estimate": 0.441179,
+   "reference_estimate": 0.322464,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "brier",
+   "difference": {
+    "estimate": 0.134593,
+    "low": 0.086491,
+    "high": 0.178214
+   },
+   "n": 445,
+   "system_estimate": 0.283342,
+   "reference_estimate": 0.148749,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.018728,
+    "low": -0.04556,
+    "high": 0.03069
+   },
+   "n": 445,
+   "system_estimate": 0.04386,
+   "reference_estimate": 0.062588,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": -0.107865,
+    "low": -0.14382,
+    "high": -0.069663
+   },
+   "n": 445,
+   "system_estimate": 0.802247,
+   "reference_estimate": 0.910112,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": -0.107152,
+    "low": -0.143394,
+    "high": -0.068035
+   },
+   "n": 445,
+   "system_estimate": 0.79766,
+   "reference_estimate": 0.904813,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": 0.105546,
+    "low": 0.006683,
+    "high": 0.194829
+   },
+   "n": 445,
+   "system_estimate": 0.42801,
+   "reference_estimate": 0.322464,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "brier",
+   "difference": {
+    "estimate": 0.127722,
+    "low": 0.079145,
+    "high": 0.173881
+   },
+   "n": 445,
+   "system_estimate": 0.276471,
+   "reference_estimate": 0.148749,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.013063,
+    "low": -0.040208,
+    "high": 0.025843
+   },
+   "n": 445,
+   "system_estimate": 0.049524,
+   "reference_estimate": 0.062588,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": -0.110112,
+    "low": -0.148315,
+    "high": -0.069663
+   },
+   "n": 445,
+   "system_estimate": 0.8,
+   "reference_estimate": 0.910112,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": -0.107582,
+    "low": -0.14603,
+    "high": -0.06843
+   },
+   "n": 445,
+   "system_estimate": 0.797231,
+   "reference_estimate": 0.904813,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.121033,
+    "low": -0.130493,
+    "high": -0.110915
+   },
+   "n": 6998,
+   "system_estimate": 0.852353,
+   "reference_estimate": 0.973386,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "brier",
+   "difference": {
+    "estimate": -0.054175,
+    "low": -0.058699,
+    "high": -0.049402
+   },
+   "n": 6998,
+   "system_estimate": 0.514852,
+   "reference_estimate": 0.569027,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.027891,
+    "low": -0.041772,
+    "high": -0.007169
+   },
+   "n": 6998,
+   "system_estimate": 0.016885,
+   "reference_estimate": 0.044776,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": 0.010289,
+    "low": 0.005712,
+    "high": 0.014861
+   },
+   "n": 6998,
+   "system_estimate": 0.604458,
+   "reference_estimate": 0.59417,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": 0.044907,
+    "low": 0.038193,
+    "high": 0.05153
+   },
+   "n": 6998,
+   "system_estimate": 0.293383,
+   "reference_estimate": 0.248476,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "macro_f1_tuned",
+   "difference": {
+    "estimate": 0.074264,
+    "low": 0.05766,
+    "high": 0.090698
+   },
+   "n": 6998,
+   "system_estimate": 0.426052,
+   "reference_estimate": 0.351789,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "quadratic_weighted_kappa",
+   "difference": {
+    "estimate": 0.053685,
+    "low": 0.042249,
+    "high": 0.065671
+   },
+   "n": 6998,
+   "system_estimate": 0.053685,
+   "reference_estimate": 0.0,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "auroc_30d",
+   "difference": {
+    "estimate": 0.086736,
+    "low": 0.061867,
+    "high": 0.113411
+   },
+   "n": 6998,
+   "system_estimate": 0.642349,
+   "reference_estimate": 0.555613,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "calibration_intercept_30d",
+   "difference": {
+    "estimate": 1.085887,
+    "low": 1.074794,
+    "high": 1.096182
+   },
+   "n": 6998,
+   "system_estimate": -0.095655,
+   "reference_estimate": -1.181542,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev",
+   "metric": "calibration_slope_30d",
+   "difference": {
+    "estimate": -0.347298,
+    "low": -0.80143,
+    "high": 0.117404
+   },
+   "n": 6998,
+   "system_estimate": 1.188288,
+   "reference_estimate": 1.535587,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.119184,
+    "low": -0.128335,
+    "high": -0.109603
+   },
+   "n": 6998,
+   "system_estimate": 0.854202,
+   "reference_estimate": 0.973386,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "brier",
+   "difference": {
+    "estimate": -0.052505,
+    "low": -0.05668,
+    "high": -0.048311
+   },
+   "n": 6998,
+   "system_estimate": 0.516522,
+   "reference_estimate": 0.569027,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.010749,
+    "low": -0.027696,
+    "high": 0.008309
+   },
+   "n": 6998,
+   "system_estimate": 0.034027,
+   "reference_estimate": 0.044776,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": 0.007716,
+    "low": 0.00343,
+    "high": 0.01215
+   },
+   "n": 6998,
+   "system_estimate": 0.601886,
+   "reference_estimate": 0.59417,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": 0.040884,
+    "low": 0.034624,
+    "high": 0.047778
+   },
+   "n": 6998,
+   "system_estimate": 0.28936,
+   "reference_estimate": 0.248476,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "macro_f1_tuned",
+   "difference": {
+    "estimate": 0.074181,
+    "low": 0.057056,
+    "high": 0.089682
+   },
+   "n": 6998,
+   "system_estimate": 0.425969,
+   "reference_estimate": 0.351789,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "quadratic_weighted_kappa",
+   "difference": {
+    "estimate": 0.045926,
+    "low": 0.035663,
+    "high": 0.057321
+   },
+   "n": 6998,
+   "system_estimate": 0.045926,
+   "reference_estimate": 0.0,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "auroc_30d",
+   "difference": {
+    "estimate": 0.085205,
+    "low": 0.059439,
+    "high": 0.112063
+   },
+   "n": 6998,
+   "system_estimate": 0.640818,
+   "reference_estimate": 0.555613,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "calibration_intercept_30d",
+   "difference": {
+    "estimate": 1.107152,
+    "low": 1.095835,
+    "high": 1.11866
+   },
+   "n": 6998,
+   "system_estimate": -0.07439,
+   "reference_estimate": -1.181542,
+   "note": "primary"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev",
+   "metric": "calibration_slope_30d",
+   "difference": {
+    "estimate": -0.390562,
+    "low": -0.854167,
+    "high": 0.093534
+   },
+   "n": 6998,
+   "system_estimate": 1.145024,
+   "reference_estimate": 1.535587,
+   "note": "primary"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.944282,
+    "low": -0.987592,
+    "high": -0.9034
+   },
+   "n": 6998,
+   "system_estimate": 0.852353,
+   "reference_estimate": 1.796635,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "brier",
+   "difference": {
+    "estimate": -0.246405,
+    "low": -0.261216,
+    "high": -0.23287
+   },
+   "n": 6998,
+   "system_estimate": 0.514852,
+   "reference_estimate": 0.761257,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.34634,
+    "low": -0.354372,
+    "high": -0.331091
+   },
+   "n": 6998,
+   "system_estimate": 0.016885,
+   "reference_estimate": 0.363225,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": 0.010289,
+    "low": 0.005712,
+    "high": 0.014861
+   },
+   "n": 6998,
+   "system_estimate": 0.604458,
+   "reference_estimate": 0.59417,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": 0.044907,
+    "low": 0.038193,
+    "high": 0.05153
+   },
+   "n": 6998,
+   "system_estimate": 0.293383,
+   "reference_estimate": 0.248476,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "macro_f1_tuned",
+   "difference": {
+    "estimate": 0.123271,
+    "low": 0.107649,
+    "high": 0.139431
+   },
+   "n": 6998,
+   "system_estimate": 0.426052,
+   "reference_estimate": 0.302781,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "quadratic_weighted_kappa",
+   "difference": {
+    "estimate": 0.053685,
+    "low": 0.042249,
+    "high": 0.065671
+   },
+   "n": 6998,
+   "system_estimate": 0.053685,
+   "reference_estimate": 0.0,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "auroc_30d",
+   "difference": {
+    "estimate": 0.073979,
+    "low": 0.048977,
+    "high": 0.099261
+   },
+   "n": 6998,
+   "system_estimate": 0.642349,
+   "reference_estimate": 0.56837,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "calibration_intercept_30d",
+   "difference": {
+    "estimate": -1.273577,
+    "low": -1.301025,
+    "high": -1.243464
+   },
+   "n": 6998,
+   "system_estimate": -0.095655,
+   "reference_estimate": 1.177922,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev-raw",
+   "metric": "calibration_slope_30d",
+   "difference": {
+    "estimate": 0.86238,
+    "low": 0.698038,
+    "high": 1.030404
+   },
+   "n": 6998,
+   "system_estimate": 1.188288,
+   "reference_estimate": 0.325908,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.942433,
+    "low": -0.985988,
+    "high": -0.902061
+   },
+   "n": 6998,
+   "system_estimate": 0.854202,
+   "reference_estimate": 1.796635,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "brier",
+   "difference": {
+    "estimate": -0.244735,
+    "low": -0.259061,
+    "high": -0.231576
+   },
+   "n": 6998,
+   "system_estimate": 0.516522,
+   "reference_estimate": 0.761257,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.329199,
+    "low": -0.339673,
+    "high": -0.317932
+   },
+   "n": 6998,
+   "system_estimate": 0.034027,
+   "reference_estimate": 0.363225,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": 0.007716,
+    "low": 0.00343,
+    "high": 0.01215
+   },
+   "n": 6998,
+   "system_estimate": 0.601886,
+   "reference_estimate": 0.59417,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": 0.040884,
+    "low": 0.034624,
+    "high": 0.047778
+   },
+   "n": 6998,
+   "system_estimate": 0.28936,
+   "reference_estimate": 0.248476,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "macro_f1_tuned",
+   "difference": {
+    "estimate": 0.123188,
+    "low": 0.10689,
+    "high": 0.139445
+   },
+   "n": 6998,
+   "system_estimate": 0.425969,
+   "reference_estimate": 0.302781,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "quadratic_weighted_kappa",
+   "difference": {
+    "estimate": 0.045926,
+    "low": 0.035663,
+    "high": 0.057321
+   },
+   "n": 6998,
+   "system_estimate": 0.045926,
+   "reference_estimate": 0.0,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "auroc_30d",
+   "difference": {
+    "estimate": 0.072447,
+    "low": 0.047099,
+    "high": 0.098679
+   },
+   "n": 6998,
+   "system_estimate": 0.640818,
+   "reference_estimate": 0.56837,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "calibration_intercept_30d",
+   "difference": {
+    "estimate": -1.252312,
+    "low": -1.280372,
+    "high": -1.22171
+   },
+   "n": 6998,
+   "system_estimate": -0.07439,
+   "reference_estimate": 1.177922,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev-raw",
+   "metric": "calibration_slope_30d",
+   "difference": {
+    "estimate": 0.819117,
+    "low": 0.666711,
+    "high": 0.977829
+   },
+   "n": 6998,
+   "system_estimate": 1.145024,
+   "reference_estimate": 0.325908,
+   "note": "sensitivity: Jev without its temperature"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev_base",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.132578,
+    "low": -0.142317,
+    "high": -0.122399
+   },
+   "n": 6998,
+   "system_estimate": 0.852353,
+   "reference_estimate": 0.984931,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev_base",
+   "metric": "brier",
+   "difference": {
+    "estimate": -0.060706,
+    "low": -0.065449,
+    "high": -0.055848
+   },
+   "n": 6998,
+   "system_estimate": 0.514852,
+   "reference_estimate": 0.575559,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev_base",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.032379,
+    "low": -0.045631,
+    "high": -0.013882
+   },
+   "n": 6998,
+   "system_estimate": 0.016885,
+   "reference_estimate": 0.049264,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev_base",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": 0.010146,
+    "low": 0.005427,
+    "high": 0.014722
+   },
+   "n": 6998,
+   "system_estimate": 0.604458,
+   "reference_estimate": 0.594313,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev_base",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": 0.04377,
+    "low": 0.036671,
+    "high": 0.051025
+   },
+   "n": 6998,
+   "system_estimate": 0.293383,
+   "reference_estimate": 0.249614,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev_base",
+   "metric": "macro_f1_tuned",
+   "difference": {
+    "estimate": 0.045841,
+    "low": 0.027435,
+    "high": 0.064951
+   },
+   "n": 6998,
+   "system_estimate": 0.426052,
+   "reference_estimate": 0.380212,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev_base",
+   "metric": "quadratic_weighted_kappa",
+   "difference": {
+    "estimate": 0.051959,
+    "low": 0.040439,
+    "high": 0.064464
+   },
+   "n": 6998,
+   "system_estimate": 0.053685,
+   "reference_estimate": 0.001726,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev_base",
+   "metric": "auroc_30d",
+   "difference": {
+    "estimate": 0.069782,
+    "low": 0.046154,
+    "high": 0.094232
+   },
+   "n": 6998,
+   "system_estimate": 0.642349,
+   "reference_estimate": 0.572567,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev_base",
+   "metric": "calibration_intercept_30d",
+   "difference": {
+    "estimate": 1.158459,
+    "low": 1.147386,
+    "high": 1.168279
+   },
+   "n": 6998,
+   "system_estimate": -0.095655,
+   "reference_estimate": -1.254113,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J1",
+   "evaluation": "readmit_window",
+   "system": "arm_laya",
+   "reference": "jev_base",
+   "metric": "calibration_slope_30d",
+   "difference": {
+    "estimate": -0.478033,
+    "low": -0.888789,
+    "high": -0.070242
+   },
+   "n": 6998,
+   "system_estimate": 1.188288,
+   "reference_estimate": 1.666321,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev_base",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.130729,
+    "low": -0.13995,
+    "high": -0.121022
+   },
+   "n": 6998,
+   "system_estimate": 0.854202,
+   "reference_estimate": 0.984931,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev_base",
+   "metric": "brier",
+   "difference": {
+    "estimate": -0.059036,
+    "low": -0.063226,
+    "high": -0.054581
+   },
+   "n": 6998,
+   "system_estimate": 0.516522,
+   "reference_estimate": 0.575559,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev_base",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.015238,
+    "low": -0.032115,
+    "high": 0.002694
+   },
+   "n": 6998,
+   "system_estimate": 0.034027,
+   "reference_estimate": 0.049264,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev_base",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": 0.007574,
+    "low": 0.003144,
+    "high": 0.012003
+   },
+   "n": 6998,
+   "system_estimate": 0.601886,
+   "reference_estimate": 0.594313,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev_base",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": 0.039746,
+    "low": 0.033088,
+    "high": 0.046956
+   },
+   "n": 6998,
+   "system_estimate": 0.28936,
+   "reference_estimate": 0.249614,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev_base",
+   "metric": "macro_f1_tuned",
+   "difference": {
+    "estimate": 0.045758,
+    "low": 0.027484,
+    "high": 0.064169
+   },
+   "n": 6998,
+   "system_estimate": 0.425969,
+   "reference_estimate": 0.380212,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev_base",
+   "metric": "quadratic_weighted_kappa",
+   "difference": {
+    "estimate": 0.0442,
+    "low": 0.033477,
+    "high": 0.056126
+   },
+   "n": 6998,
+   "system_estimate": 0.045926,
+   "reference_estimate": 0.001726,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev_base",
+   "metric": "auroc_30d",
+   "difference": {
+    "estimate": 0.06825,
+    "low": 0.041681,
+    "high": 0.09386
+   },
+   "n": 6998,
+   "system_estimate": 0.640818,
+   "reference_estimate": 0.572567,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev_base",
+   "metric": "calibration_intercept_30d",
+   "difference": {
+    "estimate": 1.179724,
+    "low": 1.167874,
+    "high": 1.191146
+   },
+   "n": 6998,
+   "system_estimate": -0.07439,
+   "reference_estimate": -1.254113,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J2",
+   "evaluation": "readmit_window",
+   "system": "s5_final_fresh_head",
+   "reference": "jev_base",
+   "metric": "calibration_slope_30d",
+   "difference": {
+    "estimate": -0.521296,
+    "low": -0.947685,
+    "high": -0.091304
+   },
+   "n": 6998,
+   "system_estimate": 1.145024,
+   "reference_estimate": 1.666321,
+   "note": "sensitivity: Jev on the question bank's wording"
+  },
+  {
+   "section": "J3",
+   "evaluation": "pubmedqa_answer",
+   "system": "jev",
+   "reference": "prior",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.57854,
+    "low": -0.682412,
+    "high": -0.479661
+   },
+   "n": 500,
+   "system_estimate": 0.580739,
+   "reference_estimate": 1.159279,
+   "note": ""
+  },
+  {
+   "section": "J3",
+   "evaluation": "pubmedqa_answer",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.462351,
+    "low": -0.535223,
+    "high": -0.38909
+   },
+   "n": 500,
+   "system_estimate": 0.580739,
+   "reference_estimate": 1.04309,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "pubmedqa_answer",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "brier",
+   "difference": {
+    "estimate": -0.313904,
+    "low": -0.359155,
+    "high": -0.269921
+   },
+   "n": 500,
+   "system_estimate": 0.311067,
+   "reference_estimate": 0.624971,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "pubmedqa_answer",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.033059,
+    "low": -0.073922,
+    "high": 0.022884
+   },
+   "n": 500,
+   "system_estimate": 0.046674,
+   "reference_estimate": 0.079733,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "pubmedqa_answer",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": 0.262,
+    "low": 0.214,
+    "high": 0.316
+   },
+   "n": 500,
+   "system_estimate": 0.776,
+   "reference_estimate": 0.514,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "pubmedqa_answer",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": 0.314378,
+    "low": 0.261374,
+    "high": 0.372681
+   },
+   "n": 500,
+   "system_estimate": 0.603236,
+   "reference_estimate": 0.288858,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "jev",
+   "reference": "prior",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.410557,
+    "low": -0.46386,
+    "high": -0.349274
+   },
+   "n": 445,
+   "system_estimate": 0.253398,
+   "reference_estimate": 0.663954,
+   "note": "prior renormalized over yes and no"
+  },
+  {
+   "section": "J3",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.393333,
+    "low": -0.447387,
+    "high": -0.335208
+   },
+   "n": 445,
+   "system_estimate": 0.253398,
+   "reference_estimate": 0.64673,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "brier",
+   "difference": {
+    "estimate": -0.314954,
+    "low": -0.356761,
+    "high": -0.271897
+   },
+   "n": 445,
+   "system_estimate": 0.14016,
+   "reference_estimate": 0.455114,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "ece",
+   "difference": {
+    "estimate": 0.007026,
+    "low": -0.0417,
+    "high": 0.041043
+   },
+   "n": 445,
+   "system_estimate": 0.046098,
+   "reference_estimate": 0.039072,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": 0.27191,
+    "low": 0.220169,
+    "high": 0.323596
+   },
+   "n": 445,
+   "system_estimate": 0.910112,
+   "reference_estimate": 0.638202,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "pubmedqa_yes_no",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": 0.449803,
+    "low": 0.396272,
+    "high": 0.49568
+   },
+   "n": 445,
+   "system_estimate": 0.904813,
+   "reference_estimate": 0.455009,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "prior",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": 0.08729,
+    "low": 0.077359,
+    "high": 0.096123
+   },
+   "n": 6998,
+   "system_estimate": 0.973386,
+   "reference_estimate": 0.886096,
+   "note": ""
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": -0.155512,
+    "low": -0.167759,
+    "high": -0.142209
+   },
+   "n": 6998,
+   "system_estimate": 0.973386,
+   "reference_estimate": 1.128898,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "brier",
+   "difference": {
+    "estimate": -0.117576,
+    "low": -0.126276,
+    "high": -0.108416
+   },
+   "n": 6998,
+   "system_estimate": 0.569027,
+   "reference_estimate": 0.686603,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "ece",
+   "difference": {
+    "estimate": -0.175918,
+    "low": -0.187766,
+    "high": -0.164308
+   },
+   "n": 6998,
+   "system_estimate": 0.044776,
+   "reference_estimate": 0.220694,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "accuracy",
+   "difference": {
+    "estimate": 0.464561,
+    "low": 0.447982,
+    "high": 0.480569
+   },
+   "n": 6998,
+   "system_estimate": 0.59417,
+   "reference_estimate": 0.129608,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "macro_f1",
+   "difference": {
+    "estimate": 0.117248,
+    "low": 0.107374,
+    "high": 0.126454
+   },
+   "n": 6998,
+   "system_estimate": 0.248476,
+   "reference_estimate": 0.131228,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "macro_f1_tuned",
+   "difference": {
+    "estimate": 0.038005,
+    "low": 0.023542,
+    "high": 0.052532
+   },
+   "n": 6998,
+   "system_estimate": 0.351789,
+   "reference_estimate": 0.313783,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "quadratic_weighted_kappa",
+   "difference": {
+    "estimate": 0.00331,
+    "low": -0.001821,
+    "high": 0.008562
+   },
+   "n": 6998,
+   "system_estimate": 0.0,
+   "reference_estimate": -0.00331,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "auroc_30d",
+   "difference": {
+    "estimate": 0.045697,
+    "low": 0.013249,
+    "high": 0.080799
+   },
+   "n": 6998,
+   "system_estimate": 0.555613,
+   "reference_estimate": 0.509916,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "calibration_intercept_30d",
+   "difference": {
+    "estimate": 0.549346,
+    "low": 0.545553,
+    "high": 0.553065
+   },
+   "n": 6998,
+   "system_estimate": -1.181542,
+   "reference_estimate": -1.730888,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "laya_zeroshot",
+   "metric": "calibration_slope_30d",
+   "difference": {
+    "estimate": 0.510011,
+    "low": -2.113551,
+    "high": 3.116189
+   },
+   "n": 6998,
+   "system_estimate": 1.535587,
+   "reference_estimate": 1.025576,
+   "note": "the two typed-decision models not trained on these questions"
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "lightgbm",
+   "metric": "auroc_30d",
+   "difference": {
+    "estimate": -0.091241,
+    "low": -0.119243,
+    "high": -0.062428
+   },
+   "n": 6998,
+   "system_estimate": 0.555613,
+   "reference_estimate": 0.646855,
+   "note": ""
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "lightgbm",
+   "metric": "log_loss",
+   "difference": {
+    "estimate": 0.13341,
+    "low": 0.121786,
+    "high": 0.144568
+   },
+   "n": 6998,
+   "system_estimate": 0.973386,
+   "reference_estimate": 0.839976,
+   "note": ""
+  },
+  {
+   "section": "J3",
+   "evaluation": "readmit_window",
+   "system": "jev",
+   "reference": "lightgbm",
+   "metric": "ece",
+   "difference": {
+    "estimate": 0.038218,
+    "low": 0.017777,
+    "high": 0.042428
+   },
+   "n": 6998,
+   "system_estimate": 0.044776,
+   "reference_estimate": 0.006558,
+   "note": ""
+  }
+ ],
+ "subgroups": [
+  {
+   "field": "sex",
+   "group": "Female",
+   "system": "jev",
+   "n": 3729,
+   "observed_30d": {
+    "estimate": 0.087959,
+    "low": 0.07911,
+    "high": 0.097077
+   },
+   "expected_30d": {
+    "estimate": 0.23641,
+    "low": 0.235482,
+    "high": 0.23742
+   },
+   "observed_expected_30d": {
+    "estimate": 0.372063,
+    "low": 0.334632,
+    "high": 0.410593
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.170705,
+    "low": -1.287418,
+    "high": -1.061649
+   },
+   "calibration_slope_30d": {
+    "estimate": 1.413347,
+    "low": 0.74594,
+    "high": 2.023002
+   },
+   "ece": {
+    "estimate": 0.0471,
+    "low": 0.030544,
+    "high": 0.063344
+   }
+  },
+  {
+   "field": "sex",
+   "group": "Male",
+   "system": "jev",
+   "n": 3269,
+   "observed_30d": {
+    "estimate": 0.085653,
+    "low": 0.076476,
+    "high": 0.095442
+   },
+   "expected_30d": {
+    "estimate": 0.235472,
+    "low": 0.234543,
+    "high": 0.236445
+   },
+   "observed_expected_30d": {
+    "estimate": 0.363751,
+    "low": 0.324906,
+    "high": 0.404581
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.194079,
+    "low": -1.317013,
+    "high": -1.076708
+   },
+   "calibration_slope_30d": {
+    "estimate": 1.694306,
+    "low": 0.867742,
+    "high": 2.427409
+   },
+   "ece": {
+    "estimate": 0.042124,
+    "low": 0.027067,
+    "high": 0.059034
+   }
+  },
+  {
+   "field": "age_band",
+   "group": "[20-30)",
+   "system": "jev",
+   "n": 110,
+   "observed_30d": {
+    "estimate": 0.054545,
+    "low": 0.018182,
+    "high": 0.1
+   },
+   "expected_30d": {
+    "estimate": 0.240615,
+    "low": 0.233919,
+    "high": 0.247746
+   },
+   "observed_expected_30d": {
+    "estimate": 0.226692,
+    "low": 0.075481,
+    "high": 0.408489
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.711149,
+    "low": -2.846336,
+    "high": -1.079577
+   },
+   "calibration_slope_30d": {
+    "estimate": 6.233254,
+    "low": 2.553072,
+    "high": 15.782923
+   },
+   "ece": {
+    "estimate": 0.137446,
+    "low": 0.063395,
+    "high": 0.215293
+   }
+  },
+  {
+   "field": "age_band",
+   "group": "[30-40)",
+   "system": "jev",
+   "n": 255,
+   "observed_30d": {
+    "estimate": 0.082353,
+    "low": 0.05098,
+    "high": 0.113725
+   },
+   "expected_30d": {
+    "estimate": 0.235388,
+    "low": 0.231506,
+    "high": 0.239717
+   },
+   "observed_expected_30d": {
+    "estimate": 0.34986,
+    "low": 0.217186,
+    "high": 0.487289
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.238457,
+    "low": -1.74907,
+    "high": -0.866975
+   },
+   "calibration_slope_30d": {
+    "estimate": 1.175274,
+    "low": -1.416101,
+    "high": 3.141963
+   },
+   "ece": {
+    "estimate": 0.159114,
+    "low": 0.106981,
+    "high": 0.216398
+   }
+  },
+  {
+   "field": "age_band",
+   "group": "[40-50)",
+   "system": "jev",
+   "n": 726,
+   "observed_30d": {
+    "estimate": 0.056474,
+    "low": 0.041288,
+    "high": 0.073003
+   },
+   "expected_30d": {
+    "estimate": 0.235154,
+    "low": 0.232946,
+    "high": 0.237243
+   },
+   "observed_expected_30d": {
+    "estimate": 0.240157,
+    "low": 0.173774,
+    "high": 0.310599
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.641557,
+    "low": -1.985629,
+    "high": -1.365846
+   },
+   "calibration_slope_30d": {
+    "estimate": 1.83049,
+    "low": 0.235195,
+    "high": 3.264611
+   },
+   "ece": {
+    "estimate": 0.095608,
+    "low": 0.063469,
+    "high": 0.130177
+   }
+  },
+  {
+   "field": "age_band",
+   "group": "[50-60)",
+   "system": "jev",
+   "n": 1152,
+   "observed_30d": {
+    "estimate": 0.067708,
+    "low": 0.053819,
+    "high": 0.082465
+   },
+   "expected_30d": {
+    "estimate": 0.235499,
+    "low": 0.233878,
+    "high": 0.237086
+   },
+   "observed_expected_30d": {
+    "estimate": 0.28751,
+    "low": 0.227832,
+    "high": 0.348846
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.449316,
+    "low": -1.698522,
+    "high": -1.239682
+   },
+   "calibration_slope_30d": {
+    "estimate": 1.150431,
+    "low": -0.39013,
+    "high": 2.496223
+   },
+   "ece": {
+    "estimate": 0.07376,
+    "low": 0.046842,
+    "high": 0.10035
+   }
+  },
+  {
+   "field": "age_band",
+   "group": "[60-70)",
+   "system": "jev",
+   "n": 1605,
+   "observed_30d": {
+    "estimate": 0.090343,
+    "low": 0.076636,
+    "high": 0.104673
+   },
+   "expected_30d": {
+    "estimate": 0.234172,
+    "low": 0.232821,
+    "high": 0.235597
+   },
+   "observed_expected_30d": {
+    "estimate": 0.385796,
+    "low": 0.327783,
+    "high": 0.446092
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.128428,
+    "low": -1.307717,
+    "high": -0.96763
+   },
+   "calibration_slope_30d": {
+    "estimate": 2.047493,
+    "low": 0.931386,
+    "high": 3.089346
+   },
+   "ece": {
+    "estimate": 0.051255,
+    "low": 0.030924,
+    "high": 0.07324
+   }
+  },
+  {
+   "field": "age_band",
+   "group": "[70-80)",
+   "system": "jev",
+   "n": 1802,
+   "observed_30d": {
+    "estimate": 0.09323,
+    "low": 0.080466,
+    "high": 0.105993
+   },
+   "expected_30d": {
+    "estimate": 0.237618,
+    "low": 0.236353,
+    "high": 0.238906
+   },
+   "observed_expected_30d": {
+    "estimate": 0.392351,
+    "low": 0.339659,
+    "high": 0.44649
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.113018,
+    "low": -1.271648,
+    "high": -0.969115
+   },
+   "calibration_slope_30d": {
+    "estimate": 1.769782,
+    "low": 0.598901,
+    "high": 2.69705
+   },
+   "ece": {
+    "estimate": 0.011473,
+    "low": 0.008647,
+    "high": 0.036459
+   }
+  },
+  {
+   "field": "age_band",
+   "group": "[80-90)",
+   "system": "jev",
+   "n": 1088,
+   "observed_30d": {
+    "estimate": 0.120404,
+    "low": 0.101999,
+    "high": 0.13881
+   },
+   "expected_30d": {
+    "estimate": 0.237789,
+    "low": 0.236136,
+    "high": 0.239474
+   },
+   "observed_expected_30d": {
+    "estimate": 0.506349,
+    "low": 0.428385,
+    "high": 0.585268
+   },
+   "calibration_intercept_30d": {
+    "estimate": -0.826773,
+    "low": -1.01531,
+    "high": -0.660773
+   },
+   "calibration_slope_30d": {
+    "estimate": 0.236834,
+    "low": -1.272956,
+    "high": 1.530877
+   },
+   "ece": {
+    "estimate": 0.033353,
+    "low": 0.015023,
+    "high": 0.06452
+   }
+  },
+  {
+   "field": "age_band",
+   "group": "[90-100)",
+   "system": "jev",
+   "n": 184,
+   "observed_30d": {
+    "estimate": 0.092391,
+    "low": 0.054348,
+    "high": 0.141304
+   },
+   "expected_30d": {
+    "estimate": 0.232069,
+    "low": 0.228741,
+    "high": 0.236107
+   },
+   "observed_expected_30d": {
+    "estimate": 0.39812,
+    "low": 0.233772,
+    "high": 0.593641
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.09112,
+    "low": -1.66541,
+    "high": -0.6419
+   },
+   "calibration_slope_30d": {
+    "estimate": 0.757871,
+    "low": -6.581979,
+    "high": 4.296676
+   },
+   "ece": {
+    "estimate": 0.059121,
+    "low": 0.022513,
+    "high": 0.133351
+   }
+  },
+  {
+   "field": "race",
+   "group": "AfricanAmerican",
+   "system": "jev",
+   "n": 1214,
+   "observed_30d": {
+    "estimate": 0.083196,
+    "low": 0.068369,
+    "high": 0.099671
+   },
+   "expected_30d": {
+    "estimate": 0.236366,
+    "low": 0.234726,
+    "high": 0.238055
+   },
+   "observed_expected_30d": {
+    "estimate": 0.35198,
+    "low": 0.289079,
+    "high": 0.420469
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.231221,
+    "low": -1.444842,
+    "high": -1.034666
+   },
+   "calibration_slope_30d": {
+    "estimate": 1.49535,
+    "low": -0.008717,
+    "high": 2.765163
+   },
+   "ece": {
+    "estimate": 0.045027,
+    "low": 0.021739,
+    "high": 0.071911
+   }
+  },
+  {
+   "field": "race",
+   "group": "Caucasian",
+   "system": "jev",
+   "n": 5293,
+   "observed_30d": {
+    "estimate": 0.088608,
+    "low": 0.080484,
+    "high": 0.096354
+   },
+   "expected_30d": {
+    "estimate": 0.235822,
+    "low": 0.23497,
+    "high": 0.236589
+   },
+   "observed_expected_30d": {
+    "estimate": 0.375739,
+    "low": 0.341451,
+    "high": 0.407934
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.159115,
+    "low": -1.263735,
+    "high": -1.068358
+   },
+   "calibration_slope_30d": {
+    "estimate": 1.615521,
+    "low": 1.035367,
+    "high": 2.142119
+   },
+   "ece": {
+    "estimate": 0.038651,
+    "low": 0.026423,
+    "high": 0.052185
+   }
+  },
+  {
+   "field": "race",
+   "group": "Hispanic",
+   "system": "jev",
+   "n": 137,
+   "observed_30d": {
+    "estimate": 0.080292,
+    "low": 0.043796,
+    "high": 0.131387
+   },
+   "expected_30d": {
+    "estimate": 0.237949,
+    "low": 0.233264,
+    "high": 0.242825
+   },
+   "observed_expected_30d": {
+    "estimate": 0.337433,
+    "low": 0.181843,
+    "high": 0.549075
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.278942,
+    "low": -1.941827,
+    "high": -0.735267
+   },
+   "calibration_slope_30d": {
+    "estimate": 0.473893,
+    "low": -2.776357,
+    "high": 3.182602
+   },
+   "ece": {
+    "estimate": 0.08075,
+    "low": 0.038498,
+    "high": 0.167137
+   }
+  },
+  {
+   "field": "race",
+   "group": "Other",
+   "system": "jev",
+   "n": 110,
+   "observed_30d": {
+    "estimate": 0.045455,
+    "low": 0.009091,
+    "high": 0.081818
+   },
+   "expected_30d": {
+    "estimate": 0.236986,
+    "low": 0.231683,
+    "high": 0.242511
+   },
+   "observed_expected_30d": {
+    "estimate": 0.191803,
+    "low": 0.038449,
+    "high": 0.349297
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.880335,
+    "low": -3.511213,
+    "high": -1.236493
+   },
+   "calibration_slope_30d": {
+    "estimate": 0.348248,
+    "low": -11.979612,
+    "high": 4.851008
+   },
+   "ece": {
+    "estimate": 0.113625,
+    "low": 0.056957,
+    "high": 0.204742
+   }
+  },
+  {
+   "field": "race",
+   "group": "unknown",
+   "system": "jev",
+   "n": 194,
+   "observed_30d": {
+    "estimate": 0.07732,
+    "low": 0.041237,
+    "high": 0.118557
+   },
+   "expected_30d": {
+    "estimate": 0.236075,
+    "low": 0.23187,
+    "high": 0.240061
+   },
+   "observed_expected_30d": {
+    "estimate": 0.327522,
+    "low": 0.173946,
+    "high": 0.496546
+   },
+   "calibration_intercept_30d": {
+    "estimate": -1.309453,
+    "low": -1.983117,
+    "high": -0.849672
+   },
+   "calibration_slope_30d": {
+    "estimate": 1.844609,
+    "low": -1.696273,
+    "high": 4.851553
+   },
+   "ece": {
+    "estimate": 0.175113,
+    "low": 0.131009,
+    "high": 0.242742
+   }
+  }
+ ],
+ "not_built": [],
+ "j4": {
+  "note": "descriptive: Jev timed on the Mac with the network included, v0.1 on the linked shell's CPU; different machines, not compared statistically",
+  "jev": {
+   "pubmedqa_answer": {
+    "requests": 950,
+    "input_tokens": 720970,
+    "dollars": 0.030281,
+    "latency_ms_median": 228.85000000000002,
+    "latency_ms_p95": 365.48999999999984
+   },
+   "readmit_window": {
+    "requests": 34987,
+    "input_tokens": 21630376,
+    "dollars": 0.908476,
+    "latency_ms_median": 231.8,
+    "latency_ms_p95": 522.0699999999997
+   }
+  },
+  "fiorillo_v0_1": {
+   "model": "Fiorillo v0.1 (models/public_v0/release, the released files)",
+   "device": "CPU of the linked shell",
+   "cpu_count_visible": 4,
+   "platform": "Linux-6.8.0-138-generic-aarch64-with-glibc2.35",
+   "python": "3.10.12",
+   "torch": "2.14.0+cu130",
+   "rule": "docs/prompt_session6.md, J4: the first 100 test records of each question, batch 1, 4 threads, v0.1's calibration.json; load time and one warm-up record not counted",
+   "questions": {
+    "pubmedqa_answer": {
+     "n_records": 100,
+     "batch": 1,
+     "threads": 4,
+     "warm_up_records": 1,
+     "load_seconds_not_counted": 16.27,
+     "seconds_per_record_median": 0.9255,
+     "seconds_per_record_p95": 1.562,
+     "seconds_per_record_mean": 0.9981,
+     "seconds_total": 99.81,
+     "max_abs_difference_from_evaluation_probabilities": 0.001402,
+     "max_len": 768,
+     "head_max_len": 192,
+     "time_utc": "2026-09-29T02:15:16Z"
+    },
+    "readmit_window": {
+     "n_records": 100,
+     "batch": 1,
+     "threads": 4,
+     "warm_up_records": 1,
+     "load_seconds_not_counted": 15.52,
+     "seconds_per_record_median": 0.6094,
+     "seconds_per_record_p95": 0.9099,
+     "seconds_per_record_mean": 0.6559,
+     "seconds_total": 65.59,
+     "max_abs_difference_from_evaluation_probabilities": 0.000336,
+     "max_len": 768,
+     "head_max_len": 192,
+     "time_utc": "2026-09-29T02:16:48Z"
+    }
+   }
+  },
+  "jev_total": {
+   "requests": 35937,
+   "input_tokens": 22351346,
+   "dollars": 0.938757
+  }
+ }
+}

@@ -1,0 +1,429 @@
+section,evaluation,system,reference,group,metric,estimate,low,high,n,system_estimate,reference_estimate,note
+metrics,pubmedqa_answer,arm_laya,,,log_loss,0.742808,0.669808,0.816414,500,,,
+metrics,pubmedqa_answer,arm_laya,,,brier,0.413810,0.368633,0.458223,500,,,
+metrics,pubmedqa_answer,arm_laya,,,ece,0.027569,0.030068,0.081787,500,,,
+metrics,pubmedqa_answer,arm_laya,,,accuracy,0.714000,0.672000,0.756000,500,,,
+metrics,pubmedqa_answer,arm_laya,,,macro_f1,0.500519,0.474432,0.525804,500,,,
+metrics,pubmedqa_answer,arm_laya-raw,,,log_loss,0.874871,0.751419,0.997549,500,,,
+metrics,pubmedqa_answer,arm_laya-raw,,,brier,0.443163,0.382447,0.500358,500,,,
+metrics,pubmedqa_answer,arm_laya-raw,,,ece,0.137079,0.108353,0.180494,500,,,
+metrics,pubmedqa_answer,arm_laya-raw,,,accuracy,0.714000,0.672000,0.756000,500,,,
+metrics,pubmedqa_answer,arm_laya-raw,,,macro_f1,0.500519,0.474432,0.525804,500,,,
+metrics,pubmedqa_answer,laya_zeroshot,,,log_loss,1.043090,1.020660,1.067394,500,,,
+metrics,pubmedqa_answer,laya_zeroshot,,,brier,0.624971,0.609806,0.641753,500,,,
+metrics,pubmedqa_answer,laya_zeroshot,,,ece,0.079733,0.044014,0.120805,500,,,
+metrics,pubmedqa_answer,laya_zeroshot,,,accuracy,0.514000,0.470000,0.552000,500,,,
+metrics,pubmedqa_answer,laya_zeroshot,,,macro_f1,0.288858,0.251825,0.326688,500,,,
+metrics,pubmedqa_answer,laya_zeroshot-raw,,,log_loss,1.356408,1.245174,1.472220,500,,,
+metrics,pubmedqa_answer,laya_zeroshot-raw,,,brier,0.719333,0.662682,0.780247,500,,,
+metrics,pubmedqa_answer,laya_zeroshot-raw,,,ece,0.245836,0.207840,0.293221,500,,,
+metrics,pubmedqa_answer,laya_zeroshot-raw,,,accuracy,0.514000,0.470000,0.552000,500,,,
+metrics,pubmedqa_answer,laya_zeroshot-raw,,,macro_f1,0.288858,0.251825,0.326688,500,,,
+metrics,pubmedqa_answer,prior,,,log_loss,1.159279,1.040141,1.292050,500,,,
+metrics,pubmedqa_answer,prior,,,brier,0.585499,0.550341,0.620792,500,,,
+metrics,pubmedqa_answer,prior,,,ece,0.064627,0.022627,0.108627,500,,,
+metrics,pubmedqa_answer,prior,,,accuracy,0.552000,0.508000,0.594000,500,,,
+metrics,pubmedqa_answer,prior,,,macro_f1,0.237113,0.224580,0.248432,500,,,
+metrics,pubmedqa_answer,jev,,,log_loss,0.580739,0.508480,0.653840,500,,,
+metrics,pubmedqa_answer,jev,,,brier,0.311067,0.265921,0.354542,500,,,
+metrics,pubmedqa_answer,jev,,,ece,0.046674,0.034198,0.083402,500,,,
+metrics,pubmedqa_answer,jev,,,accuracy,0.776000,0.740000,0.814000,500,,,
+metrics,pubmedqa_answer,jev,,,macro_f1,0.603236,0.566388,0.643580,500,,,
+metrics,pubmedqa_answer,jev-raw,,,log_loss,0.775674,0.629729,0.923469,500,,,
+metrics,pubmedqa_answer,jev-raw,,,brier,0.346268,0.287798,0.403074,500,,,
+metrics,pubmedqa_answer,jev-raw,,,ece,0.144359,0.114018,0.177980,500,,,
+metrics,pubmedqa_answer,jev-raw,,,accuracy,0.776000,0.740000,0.814000,500,,,
+metrics,pubmedqa_answer,jev-raw,,,macro_f1,0.603236,0.566388,0.643580,500,,,
+metrics,pubmedqa_answer,s5_final_fresh_head,,,log_loss,0.724769,0.649557,0.801055,500,,,
+metrics,pubmedqa_answer,s5_final_fresh_head,,,brier,0.407495,0.360747,0.454491,500,,,
+metrics,pubmedqa_answer,s5_final_fresh_head,,,ece,0.054821,0.040026,0.100769,500,,,
+metrics,pubmedqa_answer,s5_final_fresh_head,,,accuracy,0.712000,0.672000,0.752000,500,,,
+metrics,pubmedqa_answer,s5_final_fresh_head,,,macro_f1,0.499774,0.474723,0.524230,500,,,
+metrics,pubmedqa_answer,s5_final_fresh_head-raw,,,log_loss,0.794896,0.685423,0.901291,500,,,
+metrics,pubmedqa_answer,s5_final_fresh_head-raw,,,brier,0.429352,0.372793,0.487246,500,,,
+metrics,pubmedqa_answer,s5_final_fresh_head-raw,,,ece,0.121047,0.096073,0.165669,500,,,
+metrics,pubmedqa_answer,s5_final_fresh_head-raw,,,accuracy,0.712000,0.672000,0.752000,500,,,
+metrics,pubmedqa_answer,s5_final_fresh_head-raw,,,macro_f1,0.499774,0.474723,0.524230,500,,,
+metrics,pubmedqa_yes_no,arm_laya,,,log_loss,0.441179,0.396630,0.483858,445,,,
+metrics,pubmedqa_yes_no,arm_laya,,,brier,0.283342,0.247459,0.317643,445,,,
+metrics,pubmedqa_yes_no,arm_laya,,,ece,0.043860,0.032935,0.085006,445,,,
+metrics,pubmedqa_yes_no,arm_laya,,,accuracy,0.802247,0.764045,0.838202,445,,,
+metrics,pubmedqa_yes_no,arm_laya,,,macro_f1,0.797660,0.759661,0.832918,445,,,
+metrics,pubmedqa_yes_no,arm_laya-raw,,,log_loss,0.461604,0.390638,0.532666,445,,,
+metrics,pubmedqa_yes_no,arm_laya-raw,,,brier,0.293360,0.245980,0.341177,445,,,
+metrics,pubmedqa_yes_no,arm_laya-raw,,,ece,0.076881,0.055209,0.112978,445,,,
+metrics,pubmedqa_yes_no,arm_laya-raw,,,accuracy,0.802247,0.764045,0.838202,445,,,
+metrics,pubmedqa_yes_no,arm_laya-raw,,,macro_f1,0.797660,0.759661,0.832918,445,,,
+metrics,pubmedqa_yes_no,laya_zeroshot,,,log_loss,0.646730,0.622034,0.673382,445,,,
+metrics,pubmedqa_yes_no,laya_zeroshot,,,brier,0.455114,0.431359,0.480776,445,,,
+metrics,pubmedqa_yes_no,laya_zeroshot,,,ece,0.039072,0.020605,0.086112,445,,,
+metrics,pubmedqa_yes_no,laya_zeroshot,,,accuracy,0.638202,0.593258,0.683146,445,,,
+metrics,pubmedqa_yes_no,laya_zeroshot,,,macro_f1,0.455009,0.414476,0.495765,445,,,
+metrics,pubmedqa_yes_no,laya_zeroshot-raw,,,log_loss,1.042131,0.908059,1.171424,445,,,
+metrics,pubmedqa_yes_no,laya_zeroshot-raw,,,brier,0.613832,0.540255,0.691242,445,,,
+metrics,pubmedqa_yes_no,laya_zeroshot-raw,,,ece,0.282886,0.239901,0.331948,445,,,
+metrics,pubmedqa_yes_no,laya_zeroshot-raw,,,accuracy,0.638202,0.593258,0.683146,445,,,
+metrics,pubmedqa_yes_no,laya_zeroshot-raw,,,macro_f1,0.455009,0.414476,0.495765,445,,,
+metrics,pubmedqa_yes_no,prior,,,log_loss,0.663954,0.641887,0.686021,445,,,
+metrics,pubmedqa_yes_no,prior,,,brier,0.471092,0.449458,0.492726,445,,,
+metrics,pubmedqa_yes_no,prior,,,ece,0.000116,0.000116,0.051570,445,,,
+metrics,pubmedqa_yes_no,prior,,,accuracy,0.620225,0.575281,0.665169,445,,,
+metrics,pubmedqa_yes_no,prior,,,macro_f1,0.382802,0.365193,0.399460,445,,,
+metrics,pubmedqa_yes_no,jev,,,log_loss,0.253398,0.205989,0.306524,445,,,
+metrics,pubmedqa_yes_no,jev,,,brier,0.140160,0.106883,0.178337,445,,,
+metrics,pubmedqa_yes_no,jev,,,ece,0.046098,0.031803,0.072084,445,,,
+metrics,pubmedqa_yes_no,jev,,,accuracy,0.910112,0.883146,0.934831,445,,,
+metrics,pubmedqa_yes_no,jev,,,macro_f1,0.904813,0.875729,0.931517,445,,,
+metrics,pubmedqa_yes_no,jev-raw,,,log_loss,0.322464,0.226620,0.428796,445,,,
+metrics,pubmedqa_yes_no,jev-raw,,,brier,0.148749,0.106959,0.194912,445,,,
+metrics,pubmedqa_yes_no,jev-raw,,,ece,0.062588,0.042026,0.089757,445,,,
+metrics,pubmedqa_yes_no,jev-raw,,,accuracy,0.910112,0.883146,0.934831,445,,,
+metrics,pubmedqa_yes_no,jev-raw,,,macro_f1,0.904813,0.875729,0.931517,445,,,
+metrics,pubmedqa_yes_no,s5_final_fresh_head,,,log_loss,0.428010,0.375766,0.484711,445,,,
+metrics,pubmedqa_yes_no,s5_final_fresh_head,,,brier,0.276471,0.236527,0.318194,445,,,
+metrics,pubmedqa_yes_no,s5_final_fresh_head,,,ece,0.049524,0.032506,0.086689,445,,,
+metrics,pubmedqa_yes_no,s5_final_fresh_head,,,accuracy,0.800000,0.764045,0.835955,445,,,
+metrics,pubmedqa_yes_no,s5_final_fresh_head,,,macro_f1,0.797231,0.760245,0.834340,445,,,
+metrics,pubmedqa_yes_no,s5_final_fresh_head-raw,,,log_loss,0.466695,0.393977,0.548395,445,,,
+metrics,pubmedqa_yes_no,s5_final_fresh_head-raw,,,brier,0.291206,0.243292,0.341570,445,,,
+metrics,pubmedqa_yes_no,s5_final_fresh_head-raw,,,ece,0.082108,0.057899,0.121047,445,,,
+metrics,pubmedqa_yes_no,s5_final_fresh_head-raw,,,accuracy,0.800000,0.764045,0.835955,445,,,
+metrics,pubmedqa_yes_no,s5_final_fresh_head-raw,,,macro_f1,0.797231,0.760245,0.834340,445,,,
+metrics,readmit_window,arm_laya,,,log_loss,0.852353,0.838387,0.866234,6998,,,
+metrics,readmit_window,arm_laya,,,brier,0.514852,0.506270,0.523738,6998,,,
+metrics,readmit_window,arm_laya,,,ece,0.016885,0.010068,0.029545,6998,,,
+metrics,readmit_window,arm_laya,,,accuracy,0.604458,0.593452,0.616033,6998,,,
+metrics,readmit_window,arm_laya,,,macro_f1,0.293383,0.286323,0.300236,6998,,,
+metrics,readmit_window,arm_laya,,,macro_f1_tuned,0.426052,0.412501,0.440872,6998,,,
+metrics,readmit_window,arm_laya,,,quadratic_weighted_kappa,0.053685,0.042249,0.065671,6998,,,
+metrics,readmit_window,arm_laya,,,auroc_30d,0.642349,0.618451,0.666095,6998,,,
+metrics,readmit_window,arm_laya,,,calibration_intercept_30d,-0.095655,-0.178132,-0.010297,6998,,,
+metrics,readmit_window,arm_laya,,,calibration_slope_30d,1.188288,1.006405,1.375559,6998,,,
+metrics,readmit_window,arm_laya-raw,,,log_loss,0.853081,0.837457,0.868439,6998,,,
+metrics,readmit_window,arm_laya-raw,,,brier,0.515877,0.506540,0.525526,6998,,,
+metrics,readmit_window,arm_laya-raw,,,ece,0.030344,0.021949,0.042550,6998,,,
+metrics,readmit_window,arm_laya-raw,,,accuracy,0.604458,0.593452,0.616033,6998,,,
+metrics,readmit_window,arm_laya-raw,,,macro_f1,0.293383,0.286323,0.300236,6998,,,
+metrics,readmit_window,arm_laya-raw,,,macro_f1_tuned,0.427218,0.413872,0.441199,6998,,,
+metrics,readmit_window,arm_laya-raw,,,quadratic_weighted_kappa,0.053685,0.042249,0.065671,6998,,,
+metrics,readmit_window,arm_laya-raw,,,auroc_30d,0.642200,0.618401,0.666113,6998,,,
+metrics,readmit_window,arm_laya-raw,,,calibration_intercept_30d,0.075115,-0.007609,0.160528,6998,,,
+metrics,readmit_window,arm_laya-raw,,,calibration_slope_30d,1.060846,0.898048,1.229019,6998,,,
+metrics,readmit_window,laya_zeroshot,,,log_loss,1.128898,1.127670,1.130036,6998,,,
+metrics,readmit_window,laya_zeroshot,,,brier,0.686603,0.685799,0.687346,6998,,,
+metrics,readmit_window,laya_zeroshot,,,ece,0.220694,0.212471,0.228500,6998,,,
+metrics,readmit_window,laya_zeroshot,,,accuracy,0.129608,0.121888,0.137897,6998,,,
+metrics,readmit_window,laya_zeroshot,,,macro_f1,0.131228,0.122776,0.139543,6998,,,
+metrics,readmit_window,laya_zeroshot,,,macro_f1_tuned,0.313783,0.305372,0.322969,6998,,,
+metrics,readmit_window,laya_zeroshot,,,quadratic_weighted_kappa,-0.003310,-0.008562,0.001821,6998,,,
+metrics,readmit_window,laya_zeroshot,,,auroc_30d,0.509916,0.486803,0.533014,6998,,,
+metrics,readmit_window,laya_zeroshot,,,calibration_intercept_30d,-1.730888,-1.813643,-1.646793,6998,,,
+metrics,readmit_window,laya_zeroshot,,,calibration_slope_30d,1.025576,-1.627511,3.668233,6998,,,
+metrics,readmit_window,laya_zeroshot-raw,,,log_loss,1.513546,1.500450,1.525033,6998,,,
+metrics,readmit_window,laya_zeroshot-raw,,,brier,0.891244,0.884544,0.897212,6998,,,
+metrics,readmit_window,laya_zeroshot-raw,,,ece,0.362989,0.354602,0.371106,6998,,,
+metrics,readmit_window,laya_zeroshot-raw,,,accuracy,0.129608,0.121888,0.137897,6998,,,
+metrics,readmit_window,laya_zeroshot-raw,,,macro_f1,0.131228,0.122776,0.139543,6998,,,
+metrics,readmit_window,laya_zeroshot-raw,,,macro_f1_tuned,0.332288,0.321801,0.342858,6998,,,
+metrics,readmit_window,laya_zeroshot-raw,,,quadratic_weighted_kappa,-0.003310,-0.008562,0.001821,6998,,,
+metrics,readmit_window,laya_zeroshot-raw,,,auroc_30d,0.508421,0.484871,0.531224,6998,,,
+metrics,readmit_window,laya_zeroshot-raw,,,calibration_intercept_30d,-2.313827,-2.400510,-2.229974,6998,,,
+metrics,readmit_window,laya_zeroshot-raw,,,calibration_slope_30d,0.088220,-0.196585,0.362324,6998,,,
+metrics,readmit_window,prior,,,log_loss,0.886096,0.873382,0.898439,6998,,,
+metrics,readmit_window,prior,,,brier,0.537695,0.529761,0.545345,6998,,,
+metrics,readmit_window,prior,,,ece,0.001669,0.000189,0.012675,6998,,,
+metrics,readmit_window,prior,,,accuracy,0.594170,0.582877,0.604744,6998,,,
+metrics,readmit_window,prior,,,macro_f1,0.248476,0.245493,0.251232,6998,,,
+metrics,readmit_window,prior,,,macro_f1_tuned,0.248476,0.245493,0.251232,6998,,,
+metrics,readmit_window,prior,,,quadratic_weighted_kappa,0.000000,0.000000,0.000000,6998,,,
+metrics,readmit_window,prior,,,auroc_30d,0.500000,0.500000,0.500000,6998,,,
+metrics,readmit_window,prior,,,calibration_intercept_30d,-0.029918,-0.111998,0.053650,6998,,,
+metrics,readmit_window,prior,,,calibration_slope_30d,,,,6998,,,
+metrics,readmit_window,lightgbm,,,log_loss,0.839976,0.825446,0.853777,6998,,,
+metrics,readmit_window,lightgbm,,,brier,0.505876,0.496938,0.514770,6998,,,
+metrics,readmit_window,lightgbm,,,ece,0.006558,0.007077,0.021409,6998,,,
+metrics,readmit_window,lightgbm,,,accuracy,0.609603,0.597456,0.621606,6998,,,
+metrics,readmit_window,lightgbm,,,macro_f1,0.349382,0.339578,0.359309,6998,,,
+metrics,readmit_window,lightgbm,,,macro_f1_tuned,0.441682,0.428486,0.456410,6998,,,
+metrics,readmit_window,lightgbm,,,quadratic_weighted_kappa,0.108113,0.091197,0.126239,6998,,,
+metrics,readmit_window,lightgbm,,,auroc_30d,0.646855,0.622621,0.671493,6998,,,
+metrics,readmit_window,lightgbm,,,calibration_intercept_30d,-0.030582,-0.117061,0.054874,6998,,,
+metrics,readmit_window,lightgbm,,,calibration_slope_30d,0.978150,0.824001,1.129168,6998,,,
+metrics,readmit_window,jev,,,log_loss,0.973386,0.961762,0.985620,6998,,,
+metrics,readmit_window,jev,,,brier,0.569027,0.560843,0.577458,6998,,,
+metrics,readmit_window,jev,,,ece,0.044776,0.033281,0.055863,6998,,,
+metrics,readmit_window,jev,,,accuracy,0.594170,0.582877,0.604744,6998,,,
+metrics,readmit_window,jev,,,macro_f1,0.248476,0.245493,0.251232,6998,,,
+metrics,readmit_window,jev,,,macro_f1_tuned,0.351789,0.339393,0.364585,6998,,,
+metrics,readmit_window,jev,,,quadratic_weighted_kappa,0.000000,0.000000,0.000000,6998,,,
+metrics,readmit_window,jev,,,auroc_30d,0.555613,0.530435,0.580230,6998,,,
+metrics,readmit_window,jev,,,calibration_intercept_30d,-1.181542,-1.264743,-1.097102,6998,,,
+metrics,readmit_window,jev,,,calibration_slope_30d,1.535587,1.028617,2.026603,6998,,,
+metrics,readmit_window,jev-raw,,,log_loss,1.796635,1.746627,1.848839,6998,,,
+metrics,readmit_window,jev-raw,,,brier,0.761257,0.741103,0.782641,6998,,,
+metrics,readmit_window,jev-raw,,,ece,0.363225,0.352755,0.374744,6998,,,
+metrics,readmit_window,jev-raw,,,accuracy,0.594170,0.582877,0.604744,6998,,,
+metrics,readmit_window,jev-raw,,,macro_f1,0.248476,0.245493,0.251232,6998,,,
+metrics,readmit_window,jev-raw,,,macro_f1_tuned,0.302781,0.292175,0.312811,6998,,,
+metrics,readmit_window,jev-raw,,,quadratic_weighted_kappa,0.000000,0.000000,0.000000,6998,,,
+metrics,readmit_window,jev-raw,,,auroc_30d,0.568370,0.544060,0.591978,6998,,,
+metrics,readmit_window,jev-raw,,,calibration_intercept_30d,1.177922,1.079554,1.270940,6998,,,
+metrics,readmit_window,jev-raw,,,calibration_slope_30d,0.325908,0.228110,0.419756,6998,,,
+metrics,readmit_window,jev_base,,,log_loss,0.984931,0.974022,0.996831,6998,,,
+metrics,readmit_window,jev_base,,,brier,0.575559,0.568000,0.583519,6998,,,
+metrics,readmit_window,jev_base,,,ece,0.049264,0.038270,0.060888,6998,,,
+metrics,readmit_window,jev_base,,,accuracy,0.594313,0.583020,0.605030,6998,,,
+metrics,readmit_window,jev_base,,,macro_f1,0.249614,0.245947,0.253433,6998,,,
+metrics,readmit_window,jev_base,,,macro_f1_tuned,0.380212,0.367493,0.392269,6998,,,
+metrics,readmit_window,jev_base,,,quadratic_weighted_kappa,0.001726,0.000000,0.004834,6998,,,
+metrics,readmit_window,jev_base,,,auroc_30d,0.572567,0.547803,0.595802,6998,,,
+metrics,readmit_window,jev_base,,,calibration_intercept_30d,-1.254113,-1.337188,-1.169236,6998,,,
+metrics,readmit_window,jev_base,,,calibration_slope_30d,1.666321,1.198056,2.112360,6998,,,
+metrics,readmit_window,jev_base-raw,,,log_loss,1.552002,1.511975,1.594782,6998,,,
+metrics,readmit_window,jev_base-raw,,,brier,0.728272,0.709108,0.748421,6998,,,
+metrics,readmit_window,jev_base-raw,,,ece,0.326772,0.316358,0.337961,6998,,,
+metrics,readmit_window,jev_base-raw,,,accuracy,0.594313,0.583020,0.605030,6998,,,
+metrics,readmit_window,jev_base-raw,,,macro_f1,0.249614,0.245947,0.253433,6998,,,
+metrics,readmit_window,jev_base-raw,,,macro_f1_tuned,0.296769,0.288407,0.305162,6998,,,
+metrics,readmit_window,jev_base-raw,,,quadratic_weighted_kappa,0.001726,0.000000,0.004834,6998,,,
+metrics,readmit_window,jev_base-raw,,,auroc_30d,0.575441,0.550984,0.599394,6998,,,
+metrics,readmit_window,jev_base-raw,,,calibration_intercept_30d,0.449625,0.356880,0.538097,6998,,,
+metrics,readmit_window,jev_base-raw,,,calibration_slope_30d,0.409931,0.295395,0.520461,6998,,,
+metrics,readmit_window,s5_final_fresh_head,,,log_loss,0.854202,0.840370,0.867395,6998,,,
+metrics,readmit_window,s5_final_fresh_head,,,brier,0.516522,0.507992,0.525187,6998,,,
+metrics,readmit_window,s5_final_fresh_head,,,ece,0.034027,0.023953,0.046485,6998,,,
+metrics,readmit_window,s5_final_fresh_head,,,accuracy,0.601886,0.590454,0.613182,6998,,,
+metrics,readmit_window,s5_final_fresh_head,,,macro_f1,0.289360,0.282556,0.296881,6998,,,
+metrics,readmit_window,s5_final_fresh_head,,,macro_f1_tuned,0.425969,0.412588,0.440430,6998,,,
+metrics,readmit_window,s5_final_fresh_head,,,quadratic_weighted_kappa,0.045926,0.035663,0.057321,6998,,,
+metrics,readmit_window,s5_final_fresh_head,,,auroc_30d,0.640818,0.616341,0.664900,6998,,,
+metrics,readmit_window,s5_final_fresh_head,,,calibration_intercept_30d,-0.074390,-0.156810,0.012162,6998,,,
+metrics,readmit_window,s5_final_fresh_head,,,calibration_slope_30d,1.145024,0.968341,1.309539,6998,,,
+metrics,readmit_window,s5_final_fresh_head-raw,,,log_loss,0.855106,0.839778,0.869858,6998,,,
+metrics,readmit_window,s5_final_fresh_head-raw,,,brier,0.517579,0.508251,0.526993,6998,,,
+metrics,readmit_window,s5_final_fresh_head-raw,,,ece,0.040922,0.032290,0.052430,6998,,,
+metrics,readmit_window,s5_final_fresh_head-raw,,,accuracy,0.601886,0.590454,0.613182,6998,,,
+metrics,readmit_window,s5_final_fresh_head-raw,,,macro_f1,0.289360,0.282556,0.296881,6998,,,
+metrics,readmit_window,s5_final_fresh_head-raw,,,macro_f1_tuned,0.427590,0.413896,0.442144,6998,,,
+metrics,readmit_window,s5_final_fresh_head-raw,,,quadratic_weighted_kappa,0.045926,0.035663,0.057321,6998,,,
+metrics,readmit_window,s5_final_fresh_head-raw,,,auroc_30d,0.640784,0.616172,0.664961,6998,,,
+metrics,readmit_window,s5_final_fresh_head-raw,,,calibration_intercept_30d,0.105998,0.023264,0.192878,6998,,,
+metrics,readmit_window,s5_final_fresh_head-raw,,,calibration_slope_30d,1.021786,0.863992,1.168519,6998,,,
+J1,pubmedqa_answer,arm_laya,jev,,log_loss,0.162069,0.102994,0.222960,500,0.742808,0.580739,primary
+J1,pubmedqa_answer,arm_laya,jev,,brier,0.102743,0.064978,0.140570,500,0.413810,0.311067,primary
+J1,pubmedqa_answer,arm_laya,jev,,ece,-0.019105,-0.039185,0.028270,500,0.027569,0.046674,primary
+J1,pubmedqa_answer,arm_laya,jev,,accuracy,-0.062000,-0.100000,-0.024000,500,0.714000,0.776000,primary
+J1,pubmedqa_answer,arm_laya,jev,,macro_f1,-0.102718,-0.147126,-0.059406,500,0.500519,0.603236,primary
+J2,pubmedqa_answer,s5_final_fresh_head,jev,,log_loss,0.144030,0.085996,0.207081,500,0.724769,0.580739,primary
+J2,pubmedqa_answer,s5_final_fresh_head,jev,,brier,0.096427,0.060423,0.134951,500,0.407495,0.311067,primary
+J2,pubmedqa_answer,s5_final_fresh_head,jev,,ece,0.008148,-0.028278,0.049881,500,0.054821,0.046674,primary
+J2,pubmedqa_answer,s5_final_fresh_head,jev,,accuracy,-0.064000,-0.102000,-0.028000,500,0.712000,0.776000,primary
+J2,pubmedqa_answer,s5_final_fresh_head,jev,,macro_f1,-0.103462,-0.146157,-0.063273,500,0.499774,0.603236,primary
+J1,pubmedqa_answer,arm_laya,jev-raw,,log_loss,-0.032866,-0.144473,0.078740,500,0.742808,0.775674,sensitivity: Jev without its temperature
+J1,pubmedqa_answer,arm_laya,jev-raw,,brier,0.067542,0.021184,0.111619,500,0.413810,0.346268,sensitivity: Jev without its temperature
+J1,pubmedqa_answer,arm_laya,jev-raw,,ece,-0.116790,-0.130643,-0.050516,500,0.027569,0.144359,sensitivity: Jev without its temperature
+J1,pubmedqa_answer,arm_laya,jev-raw,,accuracy,-0.062000,-0.100000,-0.024000,500,0.714000,0.776000,sensitivity: Jev without its temperature
+J1,pubmedqa_answer,arm_laya,jev-raw,,macro_f1,-0.102718,-0.147126,-0.059406,500,0.500519,0.603236,sensitivity: Jev without its temperature
+J2,pubmedqa_answer,s5_final_fresh_head,jev-raw,,log_loss,-0.050905,-0.156730,0.062958,500,0.724769,0.775674,sensitivity: Jev without its temperature
+J2,pubmedqa_answer,s5_final_fresh_head,jev-raw,,brier,0.061227,0.016271,0.108947,500,0.407495,0.346268,sensitivity: Jev without its temperature
+J2,pubmedqa_answer,s5_final_fresh_head,jev-raw,,ece,-0.089537,-0.112976,-0.040220,500,0.054821,0.144359,sensitivity: Jev without its temperature
+J2,pubmedqa_answer,s5_final_fresh_head,jev-raw,,accuracy,-0.064000,-0.102000,-0.028000,500,0.712000,0.776000,sensitivity: Jev without its temperature
+J2,pubmedqa_answer,s5_final_fresh_head,jev-raw,,macro_f1,-0.103462,-0.146157,-0.063273,500,0.499774,0.603236,sensitivity: Jev without its temperature
+J1,pubmedqa_yes_no,arm_laya,jev,,log_loss,0.187782,0.130486,0.237135,445,0.441179,0.253398,primary
+J1,pubmedqa_yes_no,arm_laya,jev,,brier,0.143182,0.100938,0.179673,445,0.283342,0.140160,primary
+J1,pubmedqa_yes_no,arm_laya,jev,,ece,-0.002238,-0.026108,0.040991,445,0.043860,0.046098,primary
+J1,pubmedqa_yes_no,arm_laya,jev,,accuracy,-0.107865,-0.143820,-0.069663,445,0.802247,0.910112,primary
+J1,pubmedqa_yes_no,arm_laya,jev,,macro_f1,-0.107152,-0.143394,-0.068035,445,0.797660,0.904813,primary
+J2,pubmedqa_yes_no,s5_final_fresh_head,jev,,log_loss,0.174613,0.116988,0.229272,445,0.428010,0.253398,primary
+J2,pubmedqa_yes_no,s5_final_fresh_head,jev,,brier,0.136311,0.094131,0.177499,445,0.276471,0.140160,primary
+J2,pubmedqa_yes_no,s5_final_fresh_head,jev,,ece,0.003426,-0.026371,0.043178,445,0.049524,0.046098,primary
+J2,pubmedqa_yes_no,s5_final_fresh_head,jev,,accuracy,-0.110112,-0.148315,-0.069663,445,0.800000,0.910112,primary
+J2,pubmedqa_yes_no,s5_final_fresh_head,jev,,macro_f1,-0.107582,-0.146030,-0.068430,445,0.797231,0.904813,primary
+J1,pubmedqa_yes_no,arm_laya,jev-raw,,log_loss,0.118715,0.015098,0.211764,445,0.441179,0.322464,sensitivity: Jev without its temperature
+J1,pubmedqa_yes_no,arm_laya,jev-raw,,brier,0.134593,0.086491,0.178214,445,0.283342,0.148749,sensitivity: Jev without its temperature
+J1,pubmedqa_yes_no,arm_laya,jev-raw,,ece,-0.018728,-0.045560,0.030690,445,0.043860,0.062588,sensitivity: Jev without its temperature
+J1,pubmedqa_yes_no,arm_laya,jev-raw,,accuracy,-0.107865,-0.143820,-0.069663,445,0.802247,0.910112,sensitivity: Jev without its temperature
+J1,pubmedqa_yes_no,arm_laya,jev-raw,,macro_f1,-0.107152,-0.143394,-0.068035,445,0.797660,0.904813,sensitivity: Jev without its temperature
+J2,pubmedqa_yes_no,s5_final_fresh_head,jev-raw,,log_loss,0.105546,0.006683,0.194829,445,0.428010,0.322464,sensitivity: Jev without its temperature
+J2,pubmedqa_yes_no,s5_final_fresh_head,jev-raw,,brier,0.127722,0.079145,0.173881,445,0.276471,0.148749,sensitivity: Jev without its temperature
+J2,pubmedqa_yes_no,s5_final_fresh_head,jev-raw,,ece,-0.013063,-0.040208,0.025843,445,0.049524,0.062588,sensitivity: Jev without its temperature
+J2,pubmedqa_yes_no,s5_final_fresh_head,jev-raw,,accuracy,-0.110112,-0.148315,-0.069663,445,0.800000,0.910112,sensitivity: Jev without its temperature
+J2,pubmedqa_yes_no,s5_final_fresh_head,jev-raw,,macro_f1,-0.107582,-0.146030,-0.068430,445,0.797231,0.904813,sensitivity: Jev without its temperature
+J1,readmit_window,arm_laya,jev,,log_loss,-0.121033,-0.130493,-0.110915,6998,0.852353,0.973386,primary
+J1,readmit_window,arm_laya,jev,,brier,-0.054175,-0.058699,-0.049402,6998,0.514852,0.569027,primary
+J1,readmit_window,arm_laya,jev,,ece,-0.027891,-0.041772,-0.007169,6998,0.016885,0.044776,primary
+J1,readmit_window,arm_laya,jev,,accuracy,0.010289,0.005712,0.014861,6998,0.604458,0.594170,primary
+J1,readmit_window,arm_laya,jev,,macro_f1,0.044907,0.038193,0.051530,6998,0.293383,0.248476,primary
+J1,readmit_window,arm_laya,jev,,macro_f1_tuned,0.074264,0.057660,0.090698,6998,0.426052,0.351789,primary
+J1,readmit_window,arm_laya,jev,,quadratic_weighted_kappa,0.053685,0.042249,0.065671,6998,0.053685,0.000000,primary
+J1,readmit_window,arm_laya,jev,,auroc_30d,0.086736,0.061867,0.113411,6998,0.642349,0.555613,primary
+J1,readmit_window,arm_laya,jev,,calibration_intercept_30d,1.085887,1.074794,1.096182,6998,-0.095655,-1.181542,primary
+J1,readmit_window,arm_laya,jev,,calibration_slope_30d,-0.347298,-0.801430,0.117404,6998,1.188288,1.535587,primary
+J2,readmit_window,s5_final_fresh_head,jev,,log_loss,-0.119184,-0.128335,-0.109603,6998,0.854202,0.973386,primary
+J2,readmit_window,s5_final_fresh_head,jev,,brier,-0.052505,-0.056680,-0.048311,6998,0.516522,0.569027,primary
+J2,readmit_window,s5_final_fresh_head,jev,,ece,-0.010749,-0.027696,0.008309,6998,0.034027,0.044776,primary
+J2,readmit_window,s5_final_fresh_head,jev,,accuracy,0.007716,0.003430,0.012150,6998,0.601886,0.594170,primary
+J2,readmit_window,s5_final_fresh_head,jev,,macro_f1,0.040884,0.034624,0.047778,6998,0.289360,0.248476,primary
+J2,readmit_window,s5_final_fresh_head,jev,,macro_f1_tuned,0.074181,0.057056,0.089682,6998,0.425969,0.351789,primary
+J2,readmit_window,s5_final_fresh_head,jev,,quadratic_weighted_kappa,0.045926,0.035663,0.057321,6998,0.045926,0.000000,primary
+J2,readmit_window,s5_final_fresh_head,jev,,auroc_30d,0.085205,0.059439,0.112063,6998,0.640818,0.555613,primary
+J2,readmit_window,s5_final_fresh_head,jev,,calibration_intercept_30d,1.107152,1.095835,1.118660,6998,-0.074390,-1.181542,primary
+J2,readmit_window,s5_final_fresh_head,jev,,calibration_slope_30d,-0.390562,-0.854167,0.093534,6998,1.145024,1.535587,primary
+J1,readmit_window,arm_laya,jev-raw,,log_loss,-0.944282,-0.987592,-0.903400,6998,0.852353,1.796635,sensitivity: Jev without its temperature
+J1,readmit_window,arm_laya,jev-raw,,brier,-0.246405,-0.261216,-0.232870,6998,0.514852,0.761257,sensitivity: Jev without its temperature
+J1,readmit_window,arm_laya,jev-raw,,ece,-0.346340,-0.354372,-0.331091,6998,0.016885,0.363225,sensitivity: Jev without its temperature
+J1,readmit_window,arm_laya,jev-raw,,accuracy,0.010289,0.005712,0.014861,6998,0.604458,0.594170,sensitivity: Jev without its temperature
+J1,readmit_window,arm_laya,jev-raw,,macro_f1,0.044907,0.038193,0.051530,6998,0.293383,0.248476,sensitivity: Jev without its temperature
+J1,readmit_window,arm_laya,jev-raw,,macro_f1_tuned,0.123271,0.107649,0.139431,6998,0.426052,0.302781,sensitivity: Jev without its temperature
+J1,readmit_window,arm_laya,jev-raw,,quadratic_weighted_kappa,0.053685,0.042249,0.065671,6998,0.053685,0.000000,sensitivity: Jev without its temperature
+J1,readmit_window,arm_laya,jev-raw,,auroc_30d,0.073979,0.048977,0.099261,6998,0.642349,0.568370,sensitivity: Jev without its temperature
+J1,readmit_window,arm_laya,jev-raw,,calibration_intercept_30d,-1.273577,-1.301025,-1.243464,6998,-0.095655,1.177922,sensitivity: Jev without its temperature
+J1,readmit_window,arm_laya,jev-raw,,calibration_slope_30d,0.862380,0.698038,1.030404,6998,1.188288,0.325908,sensitivity: Jev without its temperature
+J2,readmit_window,s5_final_fresh_head,jev-raw,,log_loss,-0.942433,-0.985988,-0.902061,6998,0.854202,1.796635,sensitivity: Jev without its temperature
+J2,readmit_window,s5_final_fresh_head,jev-raw,,brier,-0.244735,-0.259061,-0.231576,6998,0.516522,0.761257,sensitivity: Jev without its temperature
+J2,readmit_window,s5_final_fresh_head,jev-raw,,ece,-0.329199,-0.339673,-0.317932,6998,0.034027,0.363225,sensitivity: Jev without its temperature
+J2,readmit_window,s5_final_fresh_head,jev-raw,,accuracy,0.007716,0.003430,0.012150,6998,0.601886,0.594170,sensitivity: Jev without its temperature
+J2,readmit_window,s5_final_fresh_head,jev-raw,,macro_f1,0.040884,0.034624,0.047778,6998,0.289360,0.248476,sensitivity: Jev without its temperature
+J2,readmit_window,s5_final_fresh_head,jev-raw,,macro_f1_tuned,0.123188,0.106890,0.139445,6998,0.425969,0.302781,sensitivity: Jev without its temperature
+J2,readmit_window,s5_final_fresh_head,jev-raw,,quadratic_weighted_kappa,0.045926,0.035663,0.057321,6998,0.045926,0.000000,sensitivity: Jev without its temperature
+J2,readmit_window,s5_final_fresh_head,jev-raw,,auroc_30d,0.072447,0.047099,0.098679,6998,0.640818,0.568370,sensitivity: Jev without its temperature
+J2,readmit_window,s5_final_fresh_head,jev-raw,,calibration_intercept_30d,-1.252312,-1.280372,-1.221710,6998,-0.074390,1.177922,sensitivity: Jev without its temperature
+J2,readmit_window,s5_final_fresh_head,jev-raw,,calibration_slope_30d,0.819117,0.666711,0.977829,6998,1.145024,0.325908,sensitivity: Jev without its temperature
+J1,readmit_window,arm_laya,jev_base,,log_loss,-0.132578,-0.142317,-0.122399,6998,0.852353,0.984931,sensitivity: Jev on the question bank's wording
+J1,readmit_window,arm_laya,jev_base,,brier,-0.060706,-0.065449,-0.055848,6998,0.514852,0.575559,sensitivity: Jev on the question bank's wording
+J1,readmit_window,arm_laya,jev_base,,ece,-0.032379,-0.045631,-0.013882,6998,0.016885,0.049264,sensitivity: Jev on the question bank's wording
+J1,readmit_window,arm_laya,jev_base,,accuracy,0.010146,0.005427,0.014722,6998,0.604458,0.594313,sensitivity: Jev on the question bank's wording
+J1,readmit_window,arm_laya,jev_base,,macro_f1,0.043770,0.036671,0.051025,6998,0.293383,0.249614,sensitivity: Jev on the question bank's wording
+J1,readmit_window,arm_laya,jev_base,,macro_f1_tuned,0.045841,0.027435,0.064951,6998,0.426052,0.380212,sensitivity: Jev on the question bank's wording
+J1,readmit_window,arm_laya,jev_base,,quadratic_weighted_kappa,0.051959,0.040439,0.064464,6998,0.053685,0.001726,sensitivity: Jev on the question bank's wording
+J1,readmit_window,arm_laya,jev_base,,auroc_30d,0.069782,0.046154,0.094232,6998,0.642349,0.572567,sensitivity: Jev on the question bank's wording
+J1,readmit_window,arm_laya,jev_base,,calibration_intercept_30d,1.158459,1.147386,1.168279,6998,-0.095655,-1.254113,sensitivity: Jev on the question bank's wording
+J1,readmit_window,arm_laya,jev_base,,calibration_slope_30d,-0.478033,-0.888789,-0.070242,6998,1.188288,1.666321,sensitivity: Jev on the question bank's wording
+J2,readmit_window,s5_final_fresh_head,jev_base,,log_loss,-0.130729,-0.139950,-0.121022,6998,0.854202,0.984931,sensitivity: Jev on the question bank's wording
+J2,readmit_window,s5_final_fresh_head,jev_base,,brier,-0.059036,-0.063226,-0.054581,6998,0.516522,0.575559,sensitivity: Jev on the question bank's wording
+J2,readmit_window,s5_final_fresh_head,jev_base,,ece,-0.015238,-0.032115,0.002694,6998,0.034027,0.049264,sensitivity: Jev on the question bank's wording
+J2,readmit_window,s5_final_fresh_head,jev_base,,accuracy,0.007574,0.003144,0.012003,6998,0.601886,0.594313,sensitivity: Jev on the question bank's wording
+J2,readmit_window,s5_final_fresh_head,jev_base,,macro_f1,0.039746,0.033088,0.046956,6998,0.289360,0.249614,sensitivity: Jev on the question bank's wording
+J2,readmit_window,s5_final_fresh_head,jev_base,,macro_f1_tuned,0.045758,0.027484,0.064169,6998,0.425969,0.380212,sensitivity: Jev on the question bank's wording
+J2,readmit_window,s5_final_fresh_head,jev_base,,quadratic_weighted_kappa,0.044200,0.033477,0.056126,6998,0.045926,0.001726,sensitivity: Jev on the question bank's wording
+J2,readmit_window,s5_final_fresh_head,jev_base,,auroc_30d,0.068250,0.041681,0.093860,6998,0.640818,0.572567,sensitivity: Jev on the question bank's wording
+J2,readmit_window,s5_final_fresh_head,jev_base,,calibration_intercept_30d,1.179724,1.167874,1.191146,6998,-0.074390,-1.254113,sensitivity: Jev on the question bank's wording
+J2,readmit_window,s5_final_fresh_head,jev_base,,calibration_slope_30d,-0.521296,-0.947685,-0.091304,6998,1.145024,1.666321,sensitivity: Jev on the question bank's wording
+J3,pubmedqa_answer,jev,prior,,log_loss,-0.578540,-0.682412,-0.479661,500,0.580739,1.159279,
+J3,pubmedqa_answer,jev,laya_zeroshot,,log_loss,-0.462351,-0.535223,-0.389090,500,0.580739,1.043090,the two typed-decision models not trained on these questions
+J3,pubmedqa_answer,jev,laya_zeroshot,,brier,-0.313904,-0.359155,-0.269921,500,0.311067,0.624971,the two typed-decision models not trained on these questions
+J3,pubmedqa_answer,jev,laya_zeroshot,,ece,-0.033059,-0.073922,0.022884,500,0.046674,0.079733,the two typed-decision models not trained on these questions
+J3,pubmedqa_answer,jev,laya_zeroshot,,accuracy,0.262000,0.214000,0.316000,500,0.776000,0.514000,the two typed-decision models not trained on these questions
+J3,pubmedqa_answer,jev,laya_zeroshot,,macro_f1,0.314378,0.261374,0.372681,500,0.603236,0.288858,the two typed-decision models not trained on these questions
+J3,pubmedqa_yes_no,jev,prior,,log_loss,-0.410557,-0.463860,-0.349274,445,0.253398,0.663954,prior renormalized over yes and no
+J3,pubmedqa_yes_no,jev,laya_zeroshot,,log_loss,-0.393333,-0.447387,-0.335208,445,0.253398,0.646730,the two typed-decision models not trained on these questions
+J3,pubmedqa_yes_no,jev,laya_zeroshot,,brier,-0.314954,-0.356761,-0.271897,445,0.140160,0.455114,the two typed-decision models not trained on these questions
+J3,pubmedqa_yes_no,jev,laya_zeroshot,,ece,0.007026,-0.041700,0.041043,445,0.046098,0.039072,the two typed-decision models not trained on these questions
+J3,pubmedqa_yes_no,jev,laya_zeroshot,,accuracy,0.271910,0.220169,0.323596,445,0.910112,0.638202,the two typed-decision models not trained on these questions
+J3,pubmedqa_yes_no,jev,laya_zeroshot,,macro_f1,0.449803,0.396272,0.495680,445,0.904813,0.455009,the two typed-decision models not trained on these questions
+J3,readmit_window,jev,prior,,log_loss,0.087290,0.077359,0.096123,6998,0.973386,0.886096,
+J3,readmit_window,jev,laya_zeroshot,,log_loss,-0.155512,-0.167759,-0.142209,6998,0.973386,1.128898,the two typed-decision models not trained on these questions
+J3,readmit_window,jev,laya_zeroshot,,brier,-0.117576,-0.126276,-0.108416,6998,0.569027,0.686603,the two typed-decision models not trained on these questions
+J3,readmit_window,jev,laya_zeroshot,,ece,-0.175918,-0.187766,-0.164308,6998,0.044776,0.220694,the two typed-decision models not trained on these questions
+J3,readmit_window,jev,laya_zeroshot,,accuracy,0.464561,0.447982,0.480569,6998,0.594170,0.129608,the two typed-decision models not trained on these questions
+J3,readmit_window,jev,laya_zeroshot,,macro_f1,0.117248,0.107374,0.126454,6998,0.248476,0.131228,the two typed-decision models not trained on these questions
+J3,readmit_window,jev,laya_zeroshot,,macro_f1_tuned,0.038005,0.023542,0.052532,6998,0.351789,0.313783,the two typed-decision models not trained on these questions
+J3,readmit_window,jev,laya_zeroshot,,quadratic_weighted_kappa,0.003310,-0.001821,0.008562,6998,0.000000,-0.003310,the two typed-decision models not trained on these questions
+J3,readmit_window,jev,laya_zeroshot,,auroc_30d,0.045697,0.013249,0.080799,6998,0.555613,0.509916,the two typed-decision models not trained on these questions
+J3,readmit_window,jev,laya_zeroshot,,calibration_intercept_30d,0.549346,0.545553,0.553065,6998,-1.181542,-1.730888,the two typed-decision models not trained on these questions
+J3,readmit_window,jev,laya_zeroshot,,calibration_slope_30d,0.510011,-2.113551,3.116189,6998,1.535587,1.025576,the two typed-decision models not trained on these questions
+J3,readmit_window,jev,lightgbm,,auroc_30d,-0.091241,-0.119243,-0.062428,6998,0.555613,0.646855,
+J3,readmit_window,jev,lightgbm,,log_loss,0.133410,0.121786,0.144568,6998,0.973386,0.839976,
+J3,readmit_window,jev,lightgbm,,ece,0.038218,0.017777,0.042428,6998,0.044776,0.006558,
+subgroup,readmit_window,jev,,sex=Female,observed_30d,0.087959,0.079110,0.097077,3729,,,
+subgroup,readmit_window,jev,,sex=Female,expected_30d,0.236410,0.235482,0.237420,3729,,,
+subgroup,readmit_window,jev,,sex=Female,observed_expected_30d,0.372063,0.334632,0.410593,3729,,,
+subgroup,readmit_window,jev,,sex=Female,calibration_intercept_30d,-1.170705,-1.287418,-1.061649,3729,,,
+subgroup,readmit_window,jev,,sex=Female,calibration_slope_30d,1.413347,0.745940,2.023002,3729,,,
+subgroup,readmit_window,jev,,sex=Female,ece,0.047100,0.030544,0.063344,3729,,,
+subgroup,readmit_window,jev,,sex=Male,observed_30d,0.085653,0.076476,0.095442,3269,,,
+subgroup,readmit_window,jev,,sex=Male,expected_30d,0.235472,0.234543,0.236445,3269,,,
+subgroup,readmit_window,jev,,sex=Male,observed_expected_30d,0.363751,0.324906,0.404581,3269,,,
+subgroup,readmit_window,jev,,sex=Male,calibration_intercept_30d,-1.194079,-1.317013,-1.076708,3269,,,
+subgroup,readmit_window,jev,,sex=Male,calibration_slope_30d,1.694306,0.867742,2.427409,3269,,,
+subgroup,readmit_window,jev,,sex=Male,ece,0.042124,0.027067,0.059034,3269,,,
+subgroup,readmit_window,jev,,age_band=[20-30),observed_30d,0.054545,0.018182,0.100000,110,,,
+subgroup,readmit_window,jev,,age_band=[20-30),expected_30d,0.240615,0.233919,0.247746,110,,,
+subgroup,readmit_window,jev,,age_band=[20-30),observed_expected_30d,0.226692,0.075481,0.408489,110,,,
+subgroup,readmit_window,jev,,age_band=[20-30),calibration_intercept_30d,-1.711149,-2.846336,-1.079577,110,,,
+subgroup,readmit_window,jev,,age_band=[20-30),calibration_slope_30d,6.233254,2.553072,15.782923,110,,,
+subgroup,readmit_window,jev,,age_band=[20-30),ece,0.137446,0.063395,0.215293,110,,,
+subgroup,readmit_window,jev,,age_band=[30-40),observed_30d,0.082353,0.050980,0.113725,255,,,
+subgroup,readmit_window,jev,,age_band=[30-40),expected_30d,0.235388,0.231506,0.239717,255,,,
+subgroup,readmit_window,jev,,age_band=[30-40),observed_expected_30d,0.349860,0.217186,0.487289,255,,,
+subgroup,readmit_window,jev,,age_band=[30-40),calibration_intercept_30d,-1.238457,-1.749070,-0.866975,255,,,
+subgroup,readmit_window,jev,,age_band=[30-40),calibration_slope_30d,1.175274,-1.416101,3.141963,255,,,
+subgroup,readmit_window,jev,,age_band=[30-40),ece,0.159114,0.106981,0.216398,255,,,
+subgroup,readmit_window,jev,,age_band=[40-50),observed_30d,0.056474,0.041288,0.073003,726,,,
+subgroup,readmit_window,jev,,age_band=[40-50),expected_30d,0.235154,0.232946,0.237243,726,,,
+subgroup,readmit_window,jev,,age_band=[40-50),observed_expected_30d,0.240157,0.173774,0.310599,726,,,
+subgroup,readmit_window,jev,,age_band=[40-50),calibration_intercept_30d,-1.641557,-1.985629,-1.365846,726,,,
+subgroup,readmit_window,jev,,age_band=[40-50),calibration_slope_30d,1.830490,0.235195,3.264611,726,,,
+subgroup,readmit_window,jev,,age_band=[40-50),ece,0.095608,0.063469,0.130177,726,,,
+subgroup,readmit_window,jev,,age_band=[50-60),observed_30d,0.067708,0.053819,0.082465,1152,,,
+subgroup,readmit_window,jev,,age_band=[50-60),expected_30d,0.235499,0.233878,0.237086,1152,,,
+subgroup,readmit_window,jev,,age_band=[50-60),observed_expected_30d,0.287510,0.227832,0.348846,1152,,,
+subgroup,readmit_window,jev,,age_band=[50-60),calibration_intercept_30d,-1.449316,-1.698522,-1.239682,1152,,,
+subgroup,readmit_window,jev,,age_band=[50-60),calibration_slope_30d,1.150431,-0.390130,2.496223,1152,,,
+subgroup,readmit_window,jev,,age_band=[50-60),ece,0.073760,0.046842,0.100350,1152,,,
+subgroup,readmit_window,jev,,age_band=[60-70),observed_30d,0.090343,0.076636,0.104673,1605,,,
+subgroup,readmit_window,jev,,age_band=[60-70),expected_30d,0.234172,0.232821,0.235597,1605,,,
+subgroup,readmit_window,jev,,age_band=[60-70),observed_expected_30d,0.385796,0.327783,0.446092,1605,,,
+subgroup,readmit_window,jev,,age_band=[60-70),calibration_intercept_30d,-1.128428,-1.307717,-0.967630,1605,,,
+subgroup,readmit_window,jev,,age_band=[60-70),calibration_slope_30d,2.047493,0.931386,3.089346,1605,,,
+subgroup,readmit_window,jev,,age_band=[60-70),ece,0.051255,0.030924,0.073240,1605,,,
+subgroup,readmit_window,jev,,age_band=[70-80),observed_30d,0.093230,0.080466,0.105993,1802,,,
+subgroup,readmit_window,jev,,age_band=[70-80),expected_30d,0.237618,0.236353,0.238906,1802,,,
+subgroup,readmit_window,jev,,age_band=[70-80),observed_expected_30d,0.392351,0.339659,0.446490,1802,,,
+subgroup,readmit_window,jev,,age_band=[70-80),calibration_intercept_30d,-1.113018,-1.271648,-0.969115,1802,,,
+subgroup,readmit_window,jev,,age_band=[70-80),calibration_slope_30d,1.769782,0.598901,2.697050,1802,,,
+subgroup,readmit_window,jev,,age_band=[70-80),ece,0.011473,0.008647,0.036459,1802,,,
+subgroup,readmit_window,jev,,age_band=[80-90),observed_30d,0.120404,0.101999,0.138810,1088,,,
+subgroup,readmit_window,jev,,age_band=[80-90),expected_30d,0.237789,0.236136,0.239474,1088,,,
+subgroup,readmit_window,jev,,age_band=[80-90),observed_expected_30d,0.506349,0.428385,0.585268,1088,,,
+subgroup,readmit_window,jev,,age_band=[80-90),calibration_intercept_30d,-0.826773,-1.015310,-0.660773,1088,,,
+subgroup,readmit_window,jev,,age_band=[80-90),calibration_slope_30d,0.236834,-1.272956,1.530877,1088,,,
+subgroup,readmit_window,jev,,age_band=[80-90),ece,0.033353,0.015023,0.064520,1088,,,
+subgroup,readmit_window,jev,,age_band=[90-100),observed_30d,0.092391,0.054348,0.141304,184,,,
+subgroup,readmit_window,jev,,age_band=[90-100),expected_30d,0.232069,0.228741,0.236107,184,,,
+subgroup,readmit_window,jev,,age_band=[90-100),observed_expected_30d,0.398120,0.233772,0.593641,184,,,
+subgroup,readmit_window,jev,,age_band=[90-100),calibration_intercept_30d,-1.091120,-1.665410,-0.641900,184,,,
+subgroup,readmit_window,jev,,age_band=[90-100),calibration_slope_30d,0.757871,-6.581979,4.296676,184,,,
+subgroup,readmit_window,jev,,age_band=[90-100),ece,0.059121,0.022513,0.133351,184,,,
+subgroup,readmit_window,jev,,race=AfricanAmerican,observed_30d,0.083196,0.068369,0.099671,1214,,,
+subgroup,readmit_window,jev,,race=AfricanAmerican,expected_30d,0.236366,0.234726,0.238055,1214,,,
+subgroup,readmit_window,jev,,race=AfricanAmerican,observed_expected_30d,0.351980,0.289079,0.420469,1214,,,
+subgroup,readmit_window,jev,,race=AfricanAmerican,calibration_intercept_30d,-1.231221,-1.444842,-1.034666,1214,,,
+subgroup,readmit_window,jev,,race=AfricanAmerican,calibration_slope_30d,1.495350,-0.008717,2.765163,1214,,,
+subgroup,readmit_window,jev,,race=AfricanAmerican,ece,0.045027,0.021739,0.071911,1214,,,
+subgroup,readmit_window,jev,,race=Caucasian,observed_30d,0.088608,0.080484,0.096354,5293,,,
+subgroup,readmit_window,jev,,race=Caucasian,expected_30d,0.235822,0.234970,0.236589,5293,,,
+subgroup,readmit_window,jev,,race=Caucasian,observed_expected_30d,0.375739,0.341451,0.407934,5293,,,
+subgroup,readmit_window,jev,,race=Caucasian,calibration_intercept_30d,-1.159115,-1.263735,-1.068358,5293,,,
+subgroup,readmit_window,jev,,race=Caucasian,calibration_slope_30d,1.615521,1.035367,2.142119,5293,,,
+subgroup,readmit_window,jev,,race=Caucasian,ece,0.038651,0.026423,0.052185,5293,,,
+subgroup,readmit_window,jev,,race=Hispanic,observed_30d,0.080292,0.043796,0.131387,137,,,
+subgroup,readmit_window,jev,,race=Hispanic,expected_30d,0.237949,0.233264,0.242825,137,,,
+subgroup,readmit_window,jev,,race=Hispanic,observed_expected_30d,0.337433,0.181843,0.549075,137,,,
+subgroup,readmit_window,jev,,race=Hispanic,calibration_intercept_30d,-1.278942,-1.941827,-0.735267,137,,,
+subgroup,readmit_window,jev,,race=Hispanic,calibration_slope_30d,0.473893,-2.776357,3.182602,137,,,
+subgroup,readmit_window,jev,,race=Hispanic,ece,0.080750,0.038498,0.167137,137,,,
+subgroup,readmit_window,jev,,race=Other,observed_30d,0.045455,0.009091,0.081818,110,,,
+subgroup,readmit_window,jev,,race=Other,expected_30d,0.236986,0.231683,0.242511,110,,,
+subgroup,readmit_window,jev,,race=Other,observed_expected_30d,0.191803,0.038449,0.349297,110,,,
+subgroup,readmit_window,jev,,race=Other,calibration_intercept_30d,-1.880335,-3.511213,-1.236493,110,,,
+subgroup,readmit_window,jev,,race=Other,calibration_slope_30d,0.348248,-11.979612,4.851008,110,,,
+subgroup,readmit_window,jev,,race=Other,ece,0.113625,0.056957,0.204742,110,,,
+subgroup,readmit_window,jev,,race=unknown,observed_30d,0.077320,0.041237,0.118557,194,,,
+subgroup,readmit_window,jev,,race=unknown,expected_30d,0.236075,0.231870,0.240061,194,,,
+subgroup,readmit_window,jev,,race=unknown,observed_expected_30d,0.327522,0.173946,0.496546,194,,,
+subgroup,readmit_window,jev,,race=unknown,calibration_intercept_30d,-1.309453,-1.983117,-0.849672,194,,,
+subgroup,readmit_window,jev,,race=unknown,calibration_slope_30d,1.844609,-1.696273,4.851553,194,,,
+subgroup,readmit_window,jev,,race=unknown,ece,0.175113,0.131009,0.242742,194,,,
+J4,,,,,descriptive,,,,,,,"{""note"": ""descriptive: Jev timed on the Mac with the network included, v0.1 on the linked shell's CPU; different machines, not compared statistically"", ""jev"": {""pubmedqa_answer"": {""requests"": 950, ""input_tokens"": 720970, ""dollars"": 0.030281, ""latency_ms_median"": 228.85000000000002, ""latency_ms_p95"": 365.48999999999984}, ""readmit_window"": {""requests"": 34987, ""input_tokens"": 21630376, ""dollars"": 0.908476, ""latency_ms_median"": 231.8, ""latency_ms_p95"": 522.0699999999997}}, ""fiorillo_v0_1"": {""model"": ""Fiorillo v0.1 (models/public_v0/release, the released files)"", ""device"": ""CPU of the linked shell"", ""cpu_count_visible"": 4, ""platform"": ""Linux-6.8.0-138-generic-aarch64-with-glibc2.35"", ""python"": ""3.10.12"", ""torch"": ""2.14.0+cu130"", ""rule"": ""docs/prompt_session6.md, J4: the first 100 test records of each question, batch 1, 4 threads, v0.1's calibration.json; load time and one warm-up record not counted"", ""questions"": {""pubmedqa_answer"": {""n_records"": 100, ""batch"": 1, ""threads"": 4, ""warm_up_records"": 1, ""load_seconds_not_counted"": 16.27, ""seconds_per_record_median"": 0.9255, ""seconds_per_record_p95"": 1.562, ""seconds_per_record_mean"": 0.9981, ""seconds_total"": 99.81, ""max_abs_difference_from_evaluation_probabilities"": 0.001402, ""max_len"": 768, ""head_max_len"": 192, ""time_utc"": ""2026-09-29T02:15:16Z""}, ""readmit_window"": {""n_records"": 100, ""batch"": 1, ""threads"": 4, ""warm_up_records"": 1, ""load_seconds_not_counted"": 15.52, ""seconds_per_record_median"": 0.6094, ""seconds_per_record_p95"": 0.9099, ""seconds_per_record_mean"": 0.6559, ""seconds_total"": 65.59, ""max_abs_difference_from_evaluation_probabilities"": 0.000336, ""max_len"": 768, ""head_max_len"": 192, ""time_utc"": ""2026-09-29T02:16:48Z""}}}, ""jev_total"": {""requests"": 35937, ""input_tokens"": 22351346, ""dollars"": 0.938757}}"
+note,,,,,contamination,,,,,,,"Known contamination: Jev's training data are not published; PubMedQA (2019) and the UCI data (2014) are public and may be in them, which would favor Jev; Laya's and ModernBERT's pretraining text may include PubMed pages; the notes of sessions 4 and 5 stand."
